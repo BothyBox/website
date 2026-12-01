@@ -32,7 +32,7 @@ const base = `http://127.0.0.1:${srv.address().port}`;
 const pages = fs
   .readdirSync(dist, { recursive: true })
   .map((f) => f.replaceAll('\\', '/'))
-  .filter((f) => f.endsWith('.html') && !/^(sky-spike|scene-mock|brand-mock)\//.test(f))
+  .filter((f) => f.endsWith('.html'))
   .map((f) => `/${f.replace(/index\.html$/, '')}`)
   .sort();
 const runs = [...pages.map((p) => [p, 1440, 900]), ['/', 390, 844]];

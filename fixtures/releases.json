@@ -4,6 +4,101 @@
   "generated": "2026-12-01",
   "releases": [
     {
+      "tag": "v2026.12.2",
+      "version": "2026.12.2",
+      "name": "BothyBox v2026.12.2",
+      "date": "2026-12-01",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v2026.12.2",
+      "changes": [
+        {
+          "title": "chore(installer): pin v2026.12.1, its sha and the hash of its final checksums.txt",
+          "pr": 504,
+          "url": "https://github.com/BothyBox/bothy/pull/504"
+        },
+        {
+          "title": "brand: the BothyBox mark, pictures and README everywhere in the product",
+          "pr": 505,
+          "url": "https://github.com/BothyBox/bothy/pull/505"
+        },
+        {
+          "title": "brand: the name is BothyBox everywhere a person reads it",
+          "pr": 506,
+          "url": "https://github.com/BothyBox/bothy/pull/506"
+        },
+        {
+          "title": "test: the own-code refusal names BothyBox",
+          "pr": 507,
+          "url": "https://github.com/BothyBox/bothy/pull/507"
+        },
+        {
+          "title": "chore(release): 2026.12.2",
+          "pr": 508,
+          "url": "https://github.com/BothyBox/bothy/pull/508"
+        }
+      ],
+      "compareUrl": "https://github.com/BothyBox/bothy/compare/v2026.12.1...v2026.12.2",
+      "assets": [
+        {
+          "name": "bothy_2026.12.2_darwin_amd64.tar.gz",
+          "size": 4242994,
+          "sha256": "75af4cbf253c351b4a4189f139f195d64de48293bd138416ba8365f0429cfb07",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.2/bothy_2026.12.2_darwin_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.2_darwin_arm64.tar.gz",
+          "size": 3889267,
+          "sha256": "66e71c099cfdb4f56093bf06f008a6a0996fe8c4e9b1085723b5636f62e9bd52",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.2/bothy_2026.12.2_darwin_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.2_linux_amd64.tar.gz",
+          "size": 4179337,
+          "sha256": "3d807c141eefe3d7186da865c8f65796d43fedd9870a64246183c92ef811d025",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.2/bothy_2026.12.2_linux_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.2_linux_arm64.tar.gz",
+          "size": 3747465,
+          "sha256": "37aee39e69e78a4e37b4ee140bf43c971c123797e452687ba49e07616ef18ecd",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.2/bothy_2026.12.2_linux_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.2_windows_amd64.zip",
+          "size": 4252484,
+          "sha256": "1ce8f7268d0073c597212b6c0f119174fc84d7cc37af3eae68b6a9a0a42eecfd",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.2/bothy_2026.12.2_windows_amd64.zip"
+        },
+        {
+          "name": "bothy_2026.12.2_windows_arm64.zip",
+          "size": 3776538,
+          "sha256": "9514e6d122f5311e0f1180b4164897ec4dbf2a37c06d516d1a1788ca6b89288d",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.2/bothy_2026.12.2_windows_arm64.zip"
+        },
+        {
+          "name": "checksums.txt",
+          "size": 694,
+          "sha256": "05ab6d60220a27afe309a450925a7ed6fc17acebf733b86a8f8e66cb7faaf07b",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.2/checksums.txt"
+        },
+        {
+          "name": "release-manifest.json",
+          "size": 4247,
+          "sha256": "a0c59fe43999922a45549e728737394330d9a8313e1bd93b3c718caf6881a274",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.2/release-manifest.json"
+        }
+      ],
+      "manifest": {
+        "schema": 1,
+        "commit": "3bff61670da7da345f9b62976316a91dd3dc717d",
+        "images": 3,
+        "platforms": [
+          "linux/amd64",
+          "linux/arm64"
+        ],
+        "thirdParty": 15
+      }
+    },
+    {
       "tag": "v2026.12.1",
       "version": "2026.12.1",
       "name": "Bothy v2026.12.1",

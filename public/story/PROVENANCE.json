@@ -1,0 +1,78 @@
+{
+  "checked": "2026-11-18",
+  "checkedBy": "Claude agent, from each asset page's structured data (license field, creativecommons.org/publicdomain/zero/1.0/) and https://polyhaven.com/license",
+  "licenceNote": "Poly Haven assets are CC0 1.0 (public domain dedication). No attribution is required; it is given anyway. Licence read on each asset page on the checked date.",
+  "budgetBytes": 307200,
+  "recipe": "assets-src/story/bake.py (Python, Pillow and NumPy via uv). Sources are the 4k .hdr files named in sourceFile; sourceSha256 is the hash of the file as downloaded. Desktop view only, AVIF only.",
+  "photos": [
+    {
+      "key": "cumulus",
+      "title": "Table Mountain 1 (Pure Sky)",
+      "authors": {
+        "Greg Zaal": "Original",
+        "Jarod Guest": "Sky edits"
+      },
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://polyhaven.com/a/table_mountain_1_puresky",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/table_mountain_1_puresky_4k.hdr",
+      "sourceSha256": "1b1c70d89fdd257b242c6790d1a3e92bcaa4e72ea5f6644641df29e9efbb8617",
+      "dateTaken": "2016-06-03",
+      "datePublished": "2022-12-03",
+      "processing": "4096x2048 equirectangular HDR, rectilinear 84 degree view (1280x800, yaw 85, pitch 19, toward the horizon), fixed exposure and a soft-shoulder tone map, sRGB, encoded to AVIF (src/scene/bake/bake.py)",
+      "files": [
+        {
+          "file": "cumulus-desk.avif",
+          "bytes": 30196,
+          "sha256": "4f3db2ec0cc68d8caa707f0d26b6020984f7fe448adb7fa709053a521f946bb9"
+        }
+      ]
+    },
+    {
+      "key": "deck",
+      "title": "Evening Road 01 (Pure Sky)",
+      "authors": {
+        "Jarod Guest": "Sky Edits",
+        "Sergej Majboroda": "Original"
+      },
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://polyhaven.com/a/evening_road_01_puresky",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/evening_road_01_puresky_4k.hdr",
+      "sourceSha256": "13619d89635fc0bcce3ad41cc5b62350e328551a5370da34f570a36dd9e6e4a0",
+      "dateTaken": "2019-08-11",
+      "datePublished": "2023-03-04",
+      "processing": "4096x2048 equirectangular HDR, rectilinear 84 degree view (1280x800, yaw 70, pitch 18, toward the horizon), fixed exposure and a soft-shoulder tone map, sRGB, encoded to AVIF (src/scene/bake/bake.py)",
+      "files": [
+        {
+          "file": "deck-desk.avif",
+          "bytes": 29874,
+          "sha256": "cf91b6eeea6d7987e379344a2c70d4a99cf0e5f22cde3ad7166489caf8cc7aad"
+        }
+      ]
+    },
+    {
+      "key": "twilight",
+      "title": "Qwantani Dusk 2 (Pure Sky)",
+      "authors": {
+        "Greg Zaal": "Photography",
+        "Jarod Guest": "Processing"
+      },
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://polyhaven.com/a/qwantani_dusk_2_puresky",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/qwantani_dusk_2_puresky_4k.hdr",
+      "sourceSha256": "dbe5f750e4753f51ef8d178553318ad8550035cac0ce5cfab058e76cf8f021d2",
+      "dateTaken": "2024-08-22",
+      "datePublished": "2025-07-11",
+      "processing": "4096x2048 equirectangular HDR, rectilinear 84 degree view (1280x800, yaw 20, pitch 18, toward the horizon), fixed exposure and a soft-shoulder tone map, sRGB, encoded to AVIF (src/scene/bake/bake.py)",
+      "files": [
+        {
+          "file": "twilight-desk.avif",
+          "bytes": 14420,
+          "sha256": "5e10fd1e9f722d8f58bce42b0a310d89d078ee418a872e567760890b0d2e5580"
+        }
+      ]
+    }
+  ]
+}

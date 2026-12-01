@@ -1,6 +1,6 @@
 // The chapter backdrops and when each is in view. Pure data, shared by the page (which renders one layer per scene),
 // the story script (which loads a scene when its chapter is near) and tests. The photographs are the owner's picks
-// from the eight sky scenes (public/scene-mock/img, CC0, provenance in PROVENANCE.json there). To use a different
+// (public/story, CC0, provenance in PROVENANCE.json there; baked by assets-src/story/bake.py). To use a different
 // scene, change `file` here: nothing else knows which photograph it is.
 export interface Scene {
   id: string;
@@ -17,15 +17,15 @@ export interface Scene {
 export const SCENES: readonly Scene[] = [
   {
     id: 'cumulus',
-    file: 'scene-mock/img/cumulus-desk.avif',
+    file: 'story/cumulus-desk.avif',
     chapter: 'inside',
     window: [0.34, 0.46, 0.56, 0.64],
     max: 0.9,
   },
-  { id: 'deck', file: 'scene-mock/img/deck-desk.avif', chapter: 'sizes', window: [0.54, 0.64, 0.72, 0.8], max: 0.9 },
+  { id: 'deck', file: 'story/deck-desk.avif', chapter: 'sizes', window: [0.54, 0.64, 0.72, 0.8], max: 0.9 },
   {
     id: 'twilight',
-    file: 'scene-mock/img/twilight-desk.avif',
+    file: 'story/twilight-desk.avif',
     chapter: 'install',
     window: [0.7, 0.8, 0.88, 0.95],
     max: 0.92,

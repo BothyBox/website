@@ -664,7 +664,7 @@
 }
 .console-frame {
   color-scheme: dark;
-  --bg: #09090b;
+  --bg: #09090c;
   --bg-2: #0b0b0d;
   --surface-1: #101013;
   --surface-2: #17171a;
@@ -683,7 +683,7 @@
   --accent-bg: color-mix(in oklab, var(--accent) 14%, transparent);
   --accent-line: color-mix(in oklab, var(--accent) 32%, transparent);
   --ring: var(--accent);
-  --brand: #3fb950;
+  --brand: #ffd58a;
   --chart-1: #6366f1;
   --chart-2: #0d9488;
   --chart-3: #ea580c;
@@ -926,7 +926,7 @@
   --accent: #2563eb;
   --accent-2: #1d4ed8;
   --accent-fg: #1d4ed8;
-  --brand: #238636;
+  --brand: #8a5a00;
   --chart-1: #4f5fd9;
   --chart-2: #0d9488;
   --chart-3: #d97706;

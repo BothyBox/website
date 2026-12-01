@@ -4,7 +4,7 @@
  * until "BothyBox" stands in its lockup; the lockup then travels into the header, and while it travels the page
  * assembles round it: the header's links and pills, the hero's badge, heading, lines and buttons, the console's peek,
  * each fading in and rising 14 px, 80 ms apart. Ported from the owner-chosen "Cube" loader in
- * public/brand-mock/loader.js (brand-options.md); pure inline SVG and the Web Animations API, no library, no WebGL.
+ * the owner's chosen loader; pure inline SVG and the Web Animations API, no library, no WebGL.
  *
  * Nothing is ever removed from the page or moved in its layout: everything is in the HTML and only its opacity and
  * `translate` animate (CLS 0). The overlay is aria-hidden and pointer-events: none; any key, click, tap, wheel or

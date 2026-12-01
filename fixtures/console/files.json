@@ -14,7 +14,7 @@
   "file": {
     "root": "notes",
     "path": "setup/first-run.md",
-    "content": "# First run\n\nThis page is example text, written for this site.\n\n## What happens\n\nBothy asks Docker what is running and lists it as **services**. It does not change those containers.\n\n- Open Services to see what it found.\n- Open Files to read the notes kept beside them.\n\n## Check it yourself\n\n```sh\ndocker compose ps\n```\n\nThe same containers should appear in both places.\n",
+    "content": "# First run\n\nThis page is example text, written for this site.\n\n## What happens\n\nBothyBox asks Docker what is running and lists it as **services**. It does not change those containers.\n\n- Open Services to see what it found.\n- Open Files to read the notes kept beside them.\n\n## Check it yourself\n\n```sh\ndocker compose ps\n```\n\nThe same containers should appear in both places.\n",
     "size": 2310,
     "mtime": 1768300000,
     "writable": false,

@@ -1,4 +1,4 @@
-// The sky's shader: raw WebGL2, ported from public/sky-spike/sky.js (owner-approved look, daylight only). Two real
+// The sky's shader: raw WebGL2, ported from the approved sky prototype (owner-approved look, daylight only). Two real
 // photographs are cross-faded and graded by the hour table; depth is derived from each photograph's own colour.
 // FAR and NEAR are the depth range that makes cloud move about 4.5x more than open sky.
 export const NEAR = 1.0;

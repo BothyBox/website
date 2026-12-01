@@ -1,4 +1,4 @@
-// Contrast and still-image checker (build plan S4, website-sky-design.md "Legibility").
+// Contrast and still-image checker (build plan S4, "Legibility").
 //
 // For each hour and viewport it renders the built home page with `?hour=`, hides the words, reads the pixels that sit
 // BEHIND each text element, and computes WCAG 2.2 contrast and APCA Lc against the real ink (the lit-text gradient's

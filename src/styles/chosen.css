@@ -1,5 +1,5 @@
 /*
- * The owner's chosen designs for sections 01 to 04 (docs/plans/thin-bothy/section-design-options.md). The closing
+ * The owner's chosen designs for sections 01 to 04. The closing
  * band and the footer (13, 14) live in chrome.css with the rest of the frame. Only transform and opacity move; every
  * motion is inside `prefers-reduced-motion: no-preference`, and reduced motion is the finished state.
  */

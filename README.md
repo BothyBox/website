@@ -1,6 +1,17 @@
+<div align="center">
+
+<img src=".github/assets/banner.svg" alt="BothyBox. One box. Nothing hidden. Home for everything you run." width="100%" />
+
+**Home for everything you run.**
+<br/>The website at [bothybox.com](https://bothybox.com): the story, the install guide, the documentation and the releases.
+
+<img src=".github/assets/divider.svg" alt="" width="100%" />
+
+</div>
+
 # bothybox.com
 
-The website of [Bothy](https://github.com/BothyBox/bothy). Static, prerendered, built from this repository and from
+The website of [BothyBox](https://github.com/BothyBox/bothy). Static, prerendered, built from this repository and from
 the product at the version `product.json` pins. React 19 renders the pages at build time only; the one script
 that ships (`src/enhance.ts`) adds copy buttons, docs search and the install menu, and no page needs it.
 
@@ -56,14 +67,13 @@ page is complete without it, so it has its own cap.
 | CSS, all | 24.3 | 28 | |
 | Lazy images on `/` (scene backdrops, the `<picture>` still) | 104.4 | 121 | |
 | Search index | 37.0 | 43 | |
-| Dev pages (`sky-spike/`, `scene-mock/`, `brand-mock/`, `section-mock/`), raw | 994.8 | 1150 | |
 | Share cards and icons (`og/`, `apple-touch-icon`, `icon-192`/`512`, `site.webmanifest`), raw | 297.9 | 343 | |
-| All of `dist/` without those, raw (1905.5 after S10; 2216.8 with `section-mock/`) | 1889 | 2560 | |
+| All of `dist/` without those, raw | 1889 | 2560 | |
 
 Share cards, home-screen icons and the manifest are fetched by a link unfurler or an "add to home screen", never by a
 page load, so they have their own row and stay out of the `dist/` total; `check:seo` also caps each card at 120 KB.
 
-The design budget is from `docs/plans/thin-bothy/website-sky-design.md`; the script warns when a row passes it. The
+The script warns when a row passes the design budget. The
 phone first load has 2.2 KB left under the design's 60 KB: the stylesheet (24 KB of the 58) is where to look first.
 To raise a limit, change `LIMITS` in the PR that grows the page and say why.
 
@@ -112,7 +122,7 @@ committed with `public/og/PROVENANCE.json` (bytes, sha256, renderer, font, contr
 card's words in `src/seo.ts`: the check fails until the images match. They are not loaded by any page, so they sit
 outside the photograph budget in `check-assets.mjs`.
 
-The mark (the Cube icon and the drawn wordmark, chosen 2026-11-18, see `docs/plans/thin-bothy/brand-options.md`) has
+The mark (the Cube icon and the drawn wordmark, chosen 2026-11-18) has
 one source, `src/brand/cube.ts`: the header and footer lockup (`components/Brand.tsx`), the icons, the share cards, and
 the first-visit intro (`src/brand/splash.ts`, a lazy chunk: the sky alone, the Cube opens, and the page assembles
 round the lockup as it flies into the header). `splash-gate.ts` decides in an inline head script before the first

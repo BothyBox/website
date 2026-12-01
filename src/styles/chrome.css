@@ -89,7 +89,7 @@ html:has(.ch-sky.sky-on[data-ink='dark']):not([data-nav-dark]) .site-nav {
 }
 /* The lockup (components/Brand.tsx): drawn on a cap height of 100, its own box 718 x 136 cap units. --cap sets the
    wordmark's cap height; the icon is 1.2 x that, and the link keeps half a cap of clear space round the mark
-   (brand-options.md: horizontal lockup at least 96 px wide). */
+   (brand rule: horizontal lockup at least 96 px wide). */
 .brand .lockup {
   --cap: 1.125rem;
   inline-size: calc(var(--cap) * 7.18);
