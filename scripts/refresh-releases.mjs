@@ -16,7 +16,7 @@ import { writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const REPO = 'YehudaBriskman/Bothy';
+const REPO = 'BothyBox/bothy';
 const here = dirname(fileURLToPath(import.meta.url));
 const out = resolve(here, '../fixtures/releases.json');
 

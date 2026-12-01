@@ -30,7 +30,7 @@ import type { FilesFixture, HealthFixture, ModulesFixture, ServicesFixture } fro
 
 const here = dirname(fileURLToPath(import.meta.url));
 const site = resolve(here, '..', '..');
-const repo = resolve(site, '..');
+const repo = resolve(process.env.SITE_REPO_ROOT ?? resolve(site, '.product'));
 const web = join(repo, 'apps/bothy-web/web/src');
 const read = (p: string) => readFileSync(p, 'utf8');
 const fixture = <T>(name: string): T => JSON.parse(read(join(site, 'fixtures/console', name))) as T;

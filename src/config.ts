@@ -32,7 +32,7 @@ export const ORIGIN: string = (env.SITE_ORIGIN ?? 'https://bothybox.com').replac
 export const BASE: string = normaliseBase(env.SITE_BASE ?? '/');
 
 /** The source repository. Documentation links that leave the site go here. */
-export const REPO_URL = 'https://github.com/YehudaBriskman/Bothy';
+export const REPO_URL = 'https://github.com/BothyBox/bothy';
 export const REPO_BRANCH = 'main';
 /** The maintainer's X account, the second way to reach us: it needs no GitHub account (listed on the GitHub profile). */
 export const X_URL = 'https://x.com/yehudabriskman';

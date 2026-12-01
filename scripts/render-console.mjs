@@ -27,7 +27,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
 export const siteRoot = resolve(here, '..');
-export const repoRoot = resolve(siteRoot, '..');
+/** The product checkout (scripts/product.mjs). */
+export const repoRoot = resolve(process.env.SITE_REPO_ROOT ?? resolve(siteRoot, '.product'));
 const web = resolve(repoRoot, 'apps/bothy-web/web/src');
 
 const require = createRequire(import.meta.url);
@@ -226,7 +227,7 @@ async function main() {
       [OUT_CSS, css],
       [OUT_FRAGMENTS, fragments],
     ]) {
-      if (!existsSync(file) || readFileSync(file, 'utf8') !== want) stale.push(file.replace(`${repoRoot}/`, ''));
+      if (!existsSync(file) || readFileSync(file, 'utf8') !== want) stale.push(file.replace(`${siteRoot}/`, ''));
     }
     if (stale.length) {
       console.error(`render-console: out of date: ${stale.join(', ')}\nrun: npm run render-console`);
@@ -239,7 +240,7 @@ async function main() {
   writeFileSync(OUT_FRAGMENTS, fragments);
   writeFileSync(OUT_CSS, css);
   console.log(
-    `render-console: wrote ${OUT_FRAGMENTS.replace(`${repoRoot}/`, '')} and ${OUT_CSS.replace(`${repoRoot}/`, '')}`,
+    `render-console: wrote ${OUT_FRAGMENTS.replace(`${siteRoot}/`, '')} and ${OUT_CSS.replace(`${siteRoot}/`, '')}`,
   );
   const i = args.indexOf('--demo');
   if (i >= 0 && args[i + 1]) {

@@ -8,7 +8,7 @@ import { assertPublicDocPath, findLeaks } from './safety.ts';
  * Loads the allowlisted repository documents and renders them.
  *
  * Build time only (it reads the filesystem). The repository root defaults to the
- * parent of `site/`; SITE_REPO_ROOT overrides it for tests and odd checkouts.
+ * product checkout in `.product/` (scripts/product.mjs); SITE_REPO_ROOT overrides it for tests and odd checkouts.
  */
 
 export type DocGroup = 'start' | 'use' | 'operate';
@@ -23,7 +23,7 @@ export interface DocPage extends RenderedDoc {
 const GROUPS: readonly DocGroup[] = ['start', 'use', 'operate'];
 
 export function repoRoot(): string {
-  return resolve(process.env.SITE_REPO_ROOT ?? resolve(process.cwd(), '..'));
+  return resolve(process.env.SITE_REPO_ROOT ?? resolve(process.cwd(), '.product'));
 }
 
 export interface AllowEntry {

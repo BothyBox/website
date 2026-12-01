@@ -1,6 +1,7 @@
-# The Bothy website
+# bothybox.com
 
-Static, prerendered, built from this repository. React 19 renders the pages at build time only; the one script
+The website of [Bothy](https://github.com/BothyBox/bothy). Static, prerendered, built from this repository and from
+the product at the version `product.json` pins. React 19 renders the pages at build time only; the one script
 that ships (`src/enhance.ts`) adds copy buttons, docs search and the install menu, and no page needs it.
 
 ```
@@ -13,34 +14,27 @@ npm run check:sky    # opt-in: pixel-sampled sky contrast, 8 hours x 2 viewports
 
 ## Quality gates, and how to run each one
 
-Every gate below runs against a fresh build (`npm run build`) and needs no network. CI runs them in the `site` job of
-`.github/workflows/ci.yml` (only when a PR touches `site/`, `docs/guide/`, the console's styles under
-`apps/bothy-web/web/src/`, or the workflow; always on a push to main; the rule is `scripts/ci-changes.sh site`), and the
-browser ones in `.github/workflows/site-browser.yml`.
+Every gate below runs against a fresh build (`npm run build`). The build needs the network once, to fetch the
+product. CI runs everything on every pull request and push to main (`.github/workflows/ci.yml` and `browser.yml`; the
+browser checks also run nightly).
 
 | Command | What it protects | In CI |
 |---|---|---|
-| `npm run format:check`, `npm run lint`, `npm run typecheck` | Style, obvious bugs, types | `site`, every run |
-| `npm test` | Unit tests: docs safety, console fixtures against the product's shapes, sky maths, these gates' own rules (`test/budgets-meta.test.mjs` feeds each rule a page that breaks it) | `site` |
-| `npm run check:assets` | Every sky photograph has a CC0 provenance entry with a matching sha256, and fits its byte budget (40 KB desktop, 20 KB phone, 300 KB all) | `site` |
-| `npm run check-console` | The rendered console (`src/console/generated/`) is current with its fixtures and the console's stylesheets | `site` |
-| `bash scripts/verify-dist.sh` | Every route exists, no physical left/right in the CSS, search index not empty, then `check:links` (every internal href, src and `#fragment` resolves to a file and an id) and `check-public` (no off-allowlist doc, tailnet address or credential shape in the output) | `site` |
-| `npm run check:meta` | The offline Lighthouse-like audit: `lang`, charset, viewport, a unique non-empty title, a meta description, the canonical equal to origin + path, exactly one level-1 heading (`aria-level` counts), no skipped heading level, no duplicate id, `target=_blank` with `rel=noopener`, every `<img>` with `alt` and `width`/`height` (CSS-sized `/sky/` backdrops exempt), and **no request to another origin** from any HTML, CSS or JS file (so nothing third-party can block rendering, and the site works offline). Known issues owned by a later slice are listed in `KNOWN` and print as warnings | `site` |
-| `npm run check:budgets` | Gzip bytes per route and asset class (table below). `--propose` prints measured + 15 % for every row; `--json` for tooling | `site`, table in the job summary |
+| `npm run format:check`, `npm run lint`, `npm run typecheck` | Style, obvious bugs, types | `checks` |
+| `npm test` | Unit tests: docs safety, console fixtures against the product's shapes, sky maths, these gates' own rules (`test/budgets-meta.test.mjs` feeds each rule a page that breaks it) | `checks` |
+| `npm run check:assets` | Every sky photograph has a CC0 provenance entry with a matching sha256, and fits its byte budget (40 KB desktop, 20 KB phone, 300 KB all) | `checks` |
+| `npm run check-console` | The rendered console (`src/console/generated/`) is current with its fixtures and the console's stylesheets | `checks` |
+| `bash scripts/verify-dist.sh` | Every route exists, no physical left/right in the CSS, search index not empty, then `check:links` (every internal href, src and `#fragment` resolves to a file and an id) and `check-public` (no off-allowlist doc, tailnet address or credential shape in the output) | `checks` |
+| `npm run check:meta` | The offline Lighthouse-like audit: `lang`, charset, viewport, a unique non-empty title, a meta description, the canonical equal to origin + path, exactly one level-1 heading (`aria-level` counts), no skipped heading level, no duplicate id, `target=_blank` with `rel=noopener`, every `<img>` with `alt` and `width`/`height` (CSS-sized `/sky/` backdrops exempt), and **no request to another origin** from any HTML, CSS or JS file (so nothing third-party can block rendering, and the site works offline). Known issues owned by a later slice are listed in `KNOWN` and print as warnings | `checks` |
+| `npm run check:budgets` | Gzip bytes per route and asset class (table below). `--propose` prints measured + 15 % for every row; `--json` for tooling | `checks`, table in the job summary |
 | `npm run check:dist` | `verify-dist.sh`, `check:meta` and `check:budgets` in one go | - |
-| `npm run check:story` | Chromium: the console demo plays from real wheel, key and touch scrolling at seven viewports, with WebGL off, the sky blocked and reduced motion | `site-browser.yml`, when `src/story`, `src/sky`, `src/console`, `src/styles`, Home, the stills or the lockfile changed (`ci-changes.sh site-browser`), nightly, by hand |
+| `npm run check:story` | Chromium: the console demo plays from real wheel, key and touch scrolling at seven viewports, with WebGL off, the sky blocked and reduced motion | `browser.yml` |
 | `npm run check:sky` | Chromium: WCAG 2.2 and APCA contrast of every text element over the sky, from pixels, 8 hours x desktop and phone (`check:sky:full`: 48 hours) | as above; table uploaded as `site-contrast` |
-| `npm run check:a11y` | Chromium: axe-core (serious/critical fail) on every page at 1440 and 390, text contrast outside the story, 320px reflow | as above, and also when a component or page changed |
-| `npm run screenshots` | Not a gate. Home at 06:30, 13:00 and 22:00 plus Install and the docs index, desktop and phone, into `.screenshots/` | every site change, uploaded as `site-screenshots`; never blocks |
+| `npm run check:a11y` | Chromium: axe-core (serious/critical fail) on every page at 1440 and 390, text contrast outside the story, 320px reflow | as above |
+| `npm run screenshots` | Not a gate. Home at 06:30, 13:00 and 22:00 plus Install and the docs index, desktop and phone, into `.screenshots/` | every run, uploaded as `site-screenshots`; never blocks |
 
 The browser checks need a Chromium: playwright-core's own (`npx playwright-core install --only-shell chromium`) or
 `CHROMIUM_PATH`. CI caches the headless shell under the playwright-core version, so it downloads once per version.
-
-Measured in CI on PR #428 (2026-11-18, warm npm cache): the `site` job 20 s; the browser checks job 2 min 19 s
-(check:story 65 s, check:sky 58 s, the headless shell download 4 s on a cache miss); the screenshots job 47 s,
-running beside it. From the plan job to the last site job: about 3 min 10 s, under the other tiers' wall time. A PR
-that touches nothing the site builds from skips all three. Locally on the WSL box the same checks take longer (story
-69 s, sky 149 s, screenshots 87 s): its headless Chromium runs few animation frames.
 
 ### Byte budgets
 
@@ -72,6 +66,14 @@ page load, so they have their own row and stay out of the `dist/` total; `check:
 The design budget is from `docs/plans/thin-bothy/website-sky-design.md`; the script warns when a row passes it. The
 phone first load has 2.2 KB left under the design's 60 KB: the stylesheet (24 KB of the 58) is where to look first.
 To raise a limit, change `LIMITS` in the PR that grows the page and say why.
+
+## The product, and which version of it
+
+The docs pages are the product's `docs/guide`, the console on the home page is drawn with the product's stylesheets,
+and the console tests compare against two of its files. `product.json` pins the tag; the npm `pre` scripts fetch it into
+`.product/` (not committed). To move the site to a new release, change `ref`, then run `npm run render-console`,
+`npm run refresh-releases` and `npm test`. To build against a checkout of your own:
+`SITE_REPO_ROOT=../bothy npm run build`.
 
 ## What it renders, and from where
 
@@ -124,15 +126,14 @@ Add `src/i18n/he.ts` (typed as `Messages`), register it in `src/i18n/locales.ts`
 `ENABLED_LOCALES`. Routes, `lang`/`dir`, `hreflang` and the language switcher follow. The stylesheet uses logical
 properties only (`verify-dist.sh` fails on `left`/`right`).
 
-## Deploying (live since 2026-11-17)
+## Deploying
 
-bothybox.com is served by GitHub Pages, source **GitHub Actions**, from `.github/workflows/site-pages.yml`.
+bothybox.com is served by GitHub Pages, source **GitHub Actions**.
 
-- **Every release tag (`v*`) deploys the site** from that tag's tree, after `npm test` and `verify-dist.sh`: a tag pushed by
-  hand through the tag trigger, a tag made by `release.yml` through a trigger on the Release workflow finishing. It can also
-  be run by hand (Actions > Deploy site to GitHub Pages > Run workflow, ref main). Merging to main does not deploy.
-- The `github-pages` environment (Settings > Environments) must allow both the branch `main` and the tag pattern `v*`.
-- DNS is at Cloudflare, **DNS only (grey cloud)**: four `A` records for the apex (`185.199.108.153`, `.109.153`, `.110.153`,
-  `.111.153`), the four matching `AAAA` records, and `www` as a `CNAME` to `yehudabriskman.github.io`. The domain is
-  verified in the GitHub account settings, so nobody else can claim it. The build writes `dist/CNAME` from `SITE_ORIGIN`.
-- To roll back, run the workflow by hand on the previous tag's ref.
+- **A merge to `main` deploys** (`.github/workflows/pages.yml`), after `npm test` and `verify-dist.sh`. By hand:
+  `gh workflow run pages.yml`.
+- DNS is at Cloudflare, **DNS only (grey cloud)**: four `A` records for the apex (`185.199.108.153`, `.109.153`,
+  `.110.153`, `.111.153`), the four matching `AAAA` records, and `www` as a `CNAME` to `bothybox.github.io`. The domain
+  is verified in the organisation's settings, so nobody else can claim it. The build writes `dist/CNAME` from
+  `SITE_ORIGIN`.
+- To roll back, revert the commit on `main`.

@@ -1,0 +1,83 @@
+# Every pull request and every push to main: the whole set of gates (what each one protects: README.md). The product
+# repository is fetched at the ref product.json pins, by the npm `pre` scripts.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  checks:
+    name: Site format, lint, typecheck, tests, build, verify, budgets
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund --prefer-offline
+
+      - name: Format check
+        run: npm run format:check
+
+      - name: Lint
+        if: always()
+        run: npm run lint
+
+      - name: Type check
+        if: always()
+        run: npm run typecheck
+
+      - name: Test
+        if: always()
+        run: npm test
+
+      - name: Build
+        id: build
+        if: always()
+        run: npm run build
+
+      - name: Image provenance and byte budgets (public/sky)
+        if: always()
+        run: npm run check:assets
+
+      - name: The rendered console matches its fixtures and the console's stylesheets
+        if: always()
+        run: npm run check-console
+
+      - name: Verify routes, links, offline rule and that nothing private was published
+        if: always() && steps.build.outcome == 'success'
+        run: bash scripts/verify-dist.sh
+
+      - name: Offline audit - title, description, canonical, lang, one h1, heading order, images, no other origin
+        if: always() && steps.build.outcome == 'success'
+        run: npm run check:meta
+
+      - name: Byte budgets per route and asset class (gzip)
+        if: always() && steps.build.outcome == 'success'
+        run: |
+          set -o pipefail
+          { echo '### Site byte budgets'; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          rc=0
+          npm run --silent check:budgets | tee -a "$GITHUB_STEP_SUMMARY" || rc=$?
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          exit $rc
+
+  browser:
+    uses: ./.github/workflows/browser.yml
+    with:
+      checks: true

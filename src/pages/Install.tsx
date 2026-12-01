@@ -217,7 +217,7 @@ export function Install({ ctx }: { ctx: PageContext }) {
           <Terminal
             label={i.source.stepsTitle}
             lines={[
-              { cmd: `git clone ${REPO_URL}.git && cd Bothy` },
+              { cmd: `git clone ${REPO_URL}.git && cd bothy` },
               { cmd: 'cp .env.example .env' },
               { cmd: 'just up' },
               { cmd: 'just urls' },

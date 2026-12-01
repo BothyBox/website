@@ -265,7 +265,7 @@ export const en = {
         release: 'The release is found, from the binary’s own version.',
         sha: 'The sha256 checks pass: the manifest against `checksums.txt`, and each image by digest.',
         attestation:
-          'The build attestation is verified when `gh` is present. When it is not, the install says it skipped that check and prints the exact command to run: `gh attestation verify checksums.txt --repo YehudaBriskman/Bothy`.',
+          'The build attestation is verified when `gh` is present. When it is not, the install says it skipped that check and prints the exact command to run: `gh attestation verify checksums.txt --repo BothyBox/bothy`.',
       },
       didHeading: 'What it did',
       did: [

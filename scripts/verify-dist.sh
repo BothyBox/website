@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Every public URL the built site must still serve, and nothing it must not.
-# Run from site/ after `npm run build`. One copy, used by CI and by the (dispatch-only) Pages deploy.
+# Run from the repository root after `npm run build`. One copy, used by CI and by the Pages deploy.
 set -u
 fail=0
 
