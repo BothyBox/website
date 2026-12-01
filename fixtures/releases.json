@@ -1,14 +1,634 @@
 {
   "schema": 1,
-  "repo": "YehudaBriskman/Bothy",
-  "generated": "2026-11-17",
+  "repo": "BothyBox/bothy",
+  "generated": "2026-12-01",
   "releases": [
+    {
+      "tag": "v2026.12.1",
+      "version": "2026.12.1",
+      "name": "Bothy v2026.12.1",
+      "date": "2026-12-01",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v2026.12.1",
+      "changes": [
+        {
+          "title": "chore(installer): pin v2026.12.0, its sha and the hash of its final checksums.txt",
+          "pr": 496,
+          "url": "https://github.com/BothyBox/bothy/pull/496"
+        },
+        {
+          "title": "fix(updater): the monitoring group applies again, and grafana stops reading as drifted",
+          "pr": 497,
+          "url": "https://github.com/BothyBox/bothy/pull/497"
+        },
+        {
+          "title": "Move to BothyBox/bothy, split the website out, Cube icons for the console",
+          "pr": 498,
+          "url": "https://github.com/BothyBox/bothy/pull/498"
+        },
+        {
+          "title": "ci: run gitleaks itself, since its action needs a licence in an organisation",
+          "pr": 503,
+          "url": "https://github.com/BothyBox/bothy/pull/503"
+        },
+        {
+          "title": "chore(release): 2026.12.1",
+          "pr": 502,
+          "url": "https://github.com/BothyBox/bothy/pull/502"
+        }
+      ],
+      "compareUrl": "https://github.com/BothyBox/bothy/compare/v2026.12.0...v2026.12.1",
+      "assets": [
+        {
+          "name": "bothy_2026.12.1_darwin_amd64.tar.gz",
+          "size": 4244646,
+          "sha256": "ddd7cc9093fe37f6960673ff03ccd914ccae3d5a3a6b8ea69087c9d09d5f2086",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.1/bothy_2026.12.1_darwin_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.1_darwin_arm64.tar.gz",
+          "size": 3888585,
+          "sha256": "8a1c20c9e2c9e9312f471a759585bb291846cb424afbd8551f06003cd6660cf5",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.1/bothy_2026.12.1_darwin_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.1_linux_amd64.tar.gz",
+          "size": 4179448,
+          "sha256": "bae4a3cb079bd86e5dd5b8b37aca94d93a9a802538724c617832ee00b93e1387",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.1/bothy_2026.12.1_linux_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.1_linux_arm64.tar.gz",
+          "size": 3747379,
+          "sha256": "736bd3372fb80aeffd06da983843bb4899b8ca78da82380adb4c3cef73e8774c",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.1/bothy_2026.12.1_linux_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.1_windows_amd64.zip",
+          "size": 4252591,
+          "sha256": "2b223e70b6c0c29ed88b3cea43617f1ca6fc9124a1844908ea63fc91f34ca9a6",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.1/bothy_2026.12.1_windows_amd64.zip"
+        },
+        {
+          "name": "bothy_2026.12.1_windows_arm64.zip",
+          "size": 3776462,
+          "sha256": "3ffe8ad7b36767c81117f9fabe408c1e87caeace975b083a64671a8bcb07b27f",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.1/bothy_2026.12.1_windows_arm64.zip"
+        },
+        {
+          "name": "checksums.txt",
+          "size": 694,
+          "sha256": "081d5f6961eaf041be35f04b36d602d36eeb7ed52d869b27c906a0e93134f8b6",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.1/checksums.txt"
+        },
+        {
+          "name": "release-manifest.json",
+          "size": 4247,
+          "sha256": "bc95fee86a7313bbda39901ce7e13dd0a4b00a76137f0dbda60c81215cad8587",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.1/release-manifest.json"
+        }
+      ],
+      "manifest": {
+        "schema": 1,
+        "commit": "d2b374c96dca42a9ec7f965380e0973015c570a3",
+        "images": 3,
+        "platforms": [
+          "linux/amd64",
+          "linux/arm64"
+        ],
+        "thirdParty": 15
+      }
+    },
+    {
+      "tag": "v2026.12.0",
+      "version": "2026.12.0",
+      "name": "Bothy v2026.12.0",
+      "date": "2026-12-01",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v2026.12.0",
+      "changes": [
+        {
+          "title": "fix(site): nothing behind the card groups below the story; footer wordmark lit by the pointer",
+          "pr": 434,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/434"
+        },
+        {
+          "title": "fix(lab): module proof survives update - the failure was a curl|grep -q pipefail race",
+          "pr": 435,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/435"
+        },
+        {
+          "title": "chore(installer): pin v2026.11.3",
+          "pr": 438,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/438"
+        },
+        {
+          "title": "feat(site): first-visit intro sequence - sky alone, the Cube opens, the page assembles round the flying lockup",
+          "pr": 436,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/436"
+        },
+        {
+          "title": "docs(site): section design options - 3 animated mocks for each of 20 sections",
+          "pr": 439,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/439"
+        },
+        {
+          "title": "feat(site): staged dot dissolve from sky to black (thin grid, rising ragged band, solid ink)",
+          "pr": 437,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/437"
+        },
+        {
+          "title": "fix(site): dot dissolve as three stages that start with the background change",
+          "pr": 441,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/441"
+        },
+        {
+          "title": "feat(site): inner pages 15-20 from the chosen section designs",
+          "pr": 442,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/442"
+        },
+        {
+          "title": "docs(site): four new home page section proposals with live mocks (parts, video slots, sizes compared, under the hood)",
+          "pr": 443,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/443"
+        },
+        {
+          "title": "feat(site): home sections 05-12 as chosen by the owner",
+          "pr": 444,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/444"
+        },
+        {
+          "title": "feat(site): chosen designs for nav, hero, console camera, descent, closing band, footer (01-04, 13, 14)",
+          "pr": 445,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/445"
+        },
+        {
+          "title": "feat(site): four new home sections - parts up close, see it in motion, sizes compared, under the hood (21-24)",
+          "pr": 446,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/446"
+        },
+        {
+          "title": "fix(site): four sizes fit one screen, scroll-scrubbed install, one icon-only copy control, black reading sections",
+          "pr": 447,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/447"
+        },
+        {
+          "title": "fix(site): scrubbed console, full-width glass nav strip, plain closing band",
+          "pr": 448,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/448"
+        },
+        {
+          "title": "fix(site): scripted screen-recording player, parts section removed, hairline wordmark",
+          "pr": 449,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/449"
+        },
+        {
+          "title": "fix(site): reading wheel for the intro text, live app mocks, paced install",
+          "pr": 451,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/451"
+        },
+        {
+          "title": "fix(site): console plays to its end once started, glass bar, hero install size, splash choreography and flash",
+          "pr": 450,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/450"
+        },
+        {
+          "title": "feat(site): richer six-chapter clip for See it move",
+          "pr": 453,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/453"
+        },
+        {
+          "title": "fix(site): quicker reading wheels, scrubbed install chapter",
+          "pr": 452,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/452"
+        },
+        {
+          "title": "fix(site): hero spacing, glass chip, install menu on top; console never drops a step",
+          "pr": 454,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/454"
+        },
+        {
+          "title": "fix(site): console stays pinned until its demo finishes; reading wheels cut to six short lines",
+          "pr": 455,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/455"
+        },
+        {
+          "title": "fix(site): console finishes behind a curtain, scroll never blocked; one reading wheel",
+          "pr": 456,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/456"
+        },
+        {
+          "title": "fix(site): daylight-only sky (no night), clean navbar, no dark sky after scrolling back",
+          "pr": 457,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/457"
+        },
+        {
+          "title": "fix(site): clean sky behind the hero title, no dimming or shadow",
+          "pr": 458,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/458"
+        },
+        {
+          "title": "Revert: clean sky behind the hero title (#458)",
+          "pr": 459,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/459"
+        },
+        {
+          "title": "fix(site): hero word shadows at half strength",
+          "pr": 460,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/460"
+        },
+        {
+          "title": "fix(site): the sky stays live; the still starts as the right hour (#463, #464)",
+          "pr": 470,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/470"
+        },
+        {
+          "title": "ci(site): the Chromium story and sky job gets 20 minutes",
+          "pr": 471,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/471"
+        },
+        {
+          "title": "fix(site): console window never stays on screen after a fast scroll (#461, #462)",
+          "pr": 469,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/469"
+        },
+        {
+          "title": "feat(site): the icon intro plays on every refresh (#466)",
+          "pr": 472,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/472"
+        },
+        {
+          "title": "perf(site): lighter start-up: dither canvas on idle, coalesced re-measure (#467)",
+          "pr": 473,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/473"
+        },
+        {
+          "title": "ci(site): deploy to bothybox.com on every release tag",
+          "pr": 474,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/474"
+        },
+        {
+          "title": "feat(site): privacy notice at /privacy/",
+          "pr": 475,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/475"
+        },
+        {
+          "title": "feat(site): accessibility statement: report on X without a GitHub account, ask for another form",
+          "pr": 477,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/477"
+        },
+        {
+          "title": "feat(site): CSP meta with script hashes, referrer policy, security.txt, pinned deploy actions",
+          "pr": 476,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/476"
+        },
+        {
+          "title": "feat(site): privacy notice: ask on X or GitHub",
+          "pr": 478,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/478"
+        },
+        {
+          "title": "fix(site): security.txt at /security.txt",
+          "pr": 479,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/479"
+        },
+        {
+          "title": "ci(site): deploy the site after an automated release",
+          "pr": 494,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/494"
+        },
+        {
+          "title": "chore(release): 2026.12.0",
+          "pr": 495,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/495"
+        }
+      ],
+      "compareUrl": "https://github.com/YehudaBriskman/Bothy/compare/v2026.11.3...v2026.12.0",
+      "assets": [
+        {
+          "name": "bothy_2026.12.0_darwin_amd64.tar.gz",
+          "size": 4223720,
+          "sha256": "2884684be2ffd5a465816bc22380122448c547d635961d654359b64046514238",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.0/bothy_2026.12.0_darwin_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.0_darwin_arm64.tar.gz",
+          "size": 3868219,
+          "sha256": "4839d73ef90f1f8833dee2d997eff8ecfedbb87e8d8c08055d2305c6a3e7e298",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.0/bothy_2026.12.0_darwin_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.0_linux_amd64.tar.gz",
+          "size": 4158455,
+          "sha256": "b63b52f00cfbc4e13c386678d00e048b73b8bf60e75d1d1cab76c9a069a911ba",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.0/bothy_2026.12.0_linux_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.0_linux_arm64.tar.gz",
+          "size": 3728290,
+          "sha256": "1f7cea8a3c8ce9239278d71e6b54f4b677e372c4d9237f507c8589040f82ca97",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.0/bothy_2026.12.0_linux_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.12.0_windows_amd64.zip",
+          "size": 4230473,
+          "sha256": "94c5ffa204068cc9423dbe80082cfa7063c73d02be1b7c3c29882ea50a1dc7d7",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.0/bothy_2026.12.0_windows_amd64.zip"
+        },
+        {
+          "name": "bothy_2026.12.0_windows_arm64.zip",
+          "size": 3754068,
+          "sha256": "a17187deef80b3378df09255bc40023e9241f67d63ea4898571f0b01cb248d80",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.0/bothy_2026.12.0_windows_arm64.zip"
+        },
+        {
+          "name": "checksums.txt",
+          "size": 694,
+          "sha256": "828ba024eaca702fbf4de6727d3305a1969ee5715d20d5785402488eb954c90a",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.0/checksums.txt"
+        },
+        {
+          "name": "release-manifest.json",
+          "size": 4267,
+          "sha256": "2eef18f3347af3cf9dec7e782edf45cf08c7e50e5d247ff5c6b24dcc07a6e344",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.12.0/release-manifest.json"
+        }
+      ],
+      "manifest": {
+        "schema": 1,
+        "commit": "d1980653e6c894a855253df4b43c010bf6754d23",
+        "images": 3,
+        "platforms": [
+          "linux/amd64",
+          "linux/arm64"
+        ],
+        "thirdParty": 15
+      }
+    },
+    {
+      "tag": "v2026.11.3",
+      "version": "2026.11.3",
+      "name": "Bothy v2026.11.3",
+      "date": "2026-11-19",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v2026.11.3",
+      "changes": [
+        {
+          "title": "chore(installer): pin v2026.11.2 and its checksums hash",
+          "pr": 396,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/396"
+        },
+        {
+          "title": "feat(cli): bothy update moves to the latest release (verified, atomic, with bothy.prev)",
+          "pr": 394,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/394"
+        },
+        {
+          "title": "test(lab): stock bothy install of the real v2026.11.2",
+          "pr": 397,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/397"
+        },
+        {
+          "title": "feat(cli,ops): bothy token verbs, read-only token mount, CLI sends tokens",
+          "pr": 395,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/395"
+        },
+        {
+          "title": "feat(cli): update --check --json, box-kind detection and the update-paths design",
+          "pr": 398,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/398"
+        },
+        {
+          "title": "feat(site): first slice of the Bothy website (static, prerendered, off until enabled)",
+          "pr": 399,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/399"
+        },
+        {
+          "title": "fix(ops): limit failed tokens per real client address, not per edge address",
+          "pr": 400,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/400"
+        },
+        {
+          "title": "docs(plans): the Bothy site as a real sky and a story told from the shelter",
+          "pr": 401,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/401"
+        },
+        {
+          "title": "docs(plans): the data and state plan (inventory, formats, migration, backup, risks)",
+          "pr": 402,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/402"
+        },
+        {
+          "title": "docs(plans): reference study of zephium.app's sky landing",
+          "pr": 403,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/403"
+        },
+        {
+          "title": "feat(backup): tokens in the state set, restore-state, optional verified second copy, doctor amber",
+          "pr": 404,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/404"
+        },
+        {
+          "title": "fix(install): survive the failures a stranger will hit (Ctrl-C, resume, port 80, foreign project, lock, key write)",
+          "pr": 405,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/405"
+        },
+        {
+          "title": "feat(cli): bothy module add/remove with budgets, dependencies, journal and rollback",
+          "pr": 406,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/406"
+        },
+        {
+          "title": "ci: skip build tiers on docs-only PRs, overlap disk free-up with setup",
+          "pr": 407,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/407"
+        },
+        {
+          "title": "docs(plans): website sky design rewrite and the ranked build plan",
+          "pr": 411,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/411"
+        },
+        {
+          "title": "ci: split the updater e2e into parallel groups",
+          "pr": 413,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/413"
+        },
+        {
+          "title": "feat(site): sky phase 0 spike (real CC0 photos, hour-graded WebGL sky)",
+          "pr": 408,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/408"
+        },
+        {
+          "title": "feat(install): refuse root, lock uninstall, crash-safe master key and receipt in one format",
+          "pr": 412,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/412"
+        },
+        {
+          "title": "feat(site): sky assets with provenance and a budget check (S2)",
+          "pr": 414,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/414"
+        },
+        {
+          "title": "feat(site): the seven honest chapters on a still sky (S1)",
+          "pr": 415,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/415"
+        },
+        {
+          "title": "fix(site): sky spike clouds back to the earlier look, new sun and moon kept",
+          "pr": 417,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/417"
+        },
+        {
+          "title": "feat(site): the console's own views as static components (S5)",
+          "pr": 416,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/416"
+        },
+        {
+          "title": "feat(site): install page, docs bands and banners, console in chapter 3 (S8)",
+          "pr": 418,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/418"
+        },
+        {
+          "title": "feat(site): the production sky as a lazy hero island (S3)",
+          "pr": 419,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/419"
+        },
+        {
+          "title": "feat(site): eight sky-only scene options as real CC0 photographs (S6, redirected)",
+          "pr": 420,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/420"
+        },
+        {
+          "title": "feat(site): per-hour contrast and still checker (S4), opt-in",
+          "pr": 421,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/421"
+        },
+        {
+          "title": "feat(site): the story scroll, sky as the page background, contrast fixed (S7)",
+          "pr": 422,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/422"
+        },
+        {
+          "title": "fix(site): the console demo plays on laptop-height windows",
+          "pr": 423,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/423"
+        },
+        {
+          "title": "feat(site): story polish - growth, caption, scroll-safe frame, halftone dissolve to black",
+          "pr": 425,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/425"
+        },
+        {
+          "title": "feat(site): ink chrome and pages - header, install menu, footer, type scale, after-story cards, About",
+          "pr": 424,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/424"
+        },
+        {
+          "title": "feat(site): chrome follows the story's end - one black, halftone band edges, nav keyed to #story-end",
+          "pr": 426,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/426"
+        },
+        {
+          "title": "feat(site): S10 SEO and share images",
+          "pr": 427,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/427"
+        },
+        {
+          "title": "feat(site): S11 budgets and CI - byte budgets, offline audit, scoped site job, browser checks, screenshots",
+          "pr": 428,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/428"
+        },
+        {
+          "title": "docs(site): brand options mock - BB icon concepts, opening-box loaders, lockup",
+          "pr": 429,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/429"
+        },
+        {
+          "title": "feat(site): accessibility pass (S9) - statement page, check:a11y, keyboard and reflow fixes",
+          "pr": 430,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/430"
+        },
+        {
+          "title": "feat(site): BothyBox brand - Cube icon, lockup, share cards and the first-visit Cube splash",
+          "pr": 431,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/431"
+        },
+        {
+          "title": "ci(site): run check:a11y in CI",
+          "pr": 432,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/432"
+        },
+        {
+          "title": "chore(release): 2026.11.3",
+          "pr": 433,
+          "url": "https://github.com/YehudaBriskman/Bothy/pull/433"
+        }
+      ],
+      "compareUrl": "https://github.com/YehudaBriskman/Bothy/compare/v2026.11.2...v2026.11.3",
+      "assets": [
+        {
+          "name": "bothy_2026.11.3_darwin_amd64.tar.gz",
+          "size": 4223688,
+          "sha256": "ed93cf7f28285332f91130aa6eb52fe48cfcc9ed4fdf639f9ce6b8c7d4129e8e",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.3/bothy_2026.11.3_darwin_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.11.3_darwin_arm64.tar.gz",
+          "size": 3868234,
+          "sha256": "e7011a34207a36a36b9b26a912f5efa639f14a9081b8f8b5347e5306142a6cb9",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.3/bothy_2026.11.3_darwin_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.11.3_linux_amd64.tar.gz",
+          "size": 4158414,
+          "sha256": "5918702a0473e2e2ce4c4a4aa08b3f760ee7e40b8a48da9f2c80a8f037358268",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.3/bothy_2026.11.3_linux_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.11.3_linux_arm64.tar.gz",
+          "size": 3728335,
+          "sha256": "a2a62dc44329461b8bfd1014eb0f76797042160db88c6ea0a7f09739a05ff1a6",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.3/bothy_2026.11.3_linux_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_2026.11.3_windows_amd64.zip",
+          "size": 4230469,
+          "sha256": "fee843fbb65768140e9e6d1e80f9b00221a8a884dcdb207f8efbe034efc5cc82",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.3/bothy_2026.11.3_windows_amd64.zip"
+        },
+        {
+          "name": "bothy_2026.11.3_windows_arm64.zip",
+          "size": 3754066,
+          "sha256": "26efe254da5ff89302cdf6fe0bc9b7201d86eef02db1a64361d308d1408312a0",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.3/bothy_2026.11.3_windows_arm64.zip"
+        },
+        {
+          "name": "checksums.txt",
+          "size": 694,
+          "sha256": "23c6a38464aeb2ae40466bb0c18f3791e8e05ec545f1077b094d78dd385edc27",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.3/checksums.txt"
+        },
+        {
+          "name": "release-manifest.json",
+          "size": 4268,
+          "sha256": "6e044c8bbee24457acbc809b01a2ac490690210a988758a9f9976c2172970e51",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.3/release-manifest.json"
+        }
+      ],
+      "manifest": {
+        "schema": 1,
+        "commit": "c83286fdec438fda2402b02062eb0cdbc7722641",
+        "images": 3,
+        "platforms": [
+          "linux/amd64",
+          "linux/arm64"
+        ],
+        "thirdParty": 15
+      }
+    },
     {
       "tag": "v2026.11.2",
       "version": "2026.11.2",
       "name": "Bothy v2026.11.2",
       "date": "2026-11-17",
-      "url": "https://github.com/YehudaBriskman/Bothy/releases/tag/v2026.11.2",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v2026.11.2",
       "changes": [
         {
           "title": "docs(plans): a Bothy website, served by the box and published (later)",
@@ -52,49 +672,49 @@
           "name": "bothy_2026.11.2_darwin_amd64.tar.gz",
           "size": 3811621,
           "sha256": "f0e1d1eb2c73ee42137e472181b088b5626704277d5f7363d1b079fb3f06d240",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.2/bothy_2026.11.2_darwin_amd64.tar.gz"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.2/bothy_2026.11.2_darwin_amd64.tar.gz"
         },
         {
           "name": "bothy_2026.11.2_darwin_arm64.tar.gz",
           "size": 3496746,
           "sha256": "730fb017baaac22186db1d1b9933a723502ee5bd05afd9dd742109f645dd7b8e",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.2/bothy_2026.11.2_darwin_arm64.tar.gz"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.2/bothy_2026.11.2_darwin_arm64.tar.gz"
         },
         {
           "name": "bothy_2026.11.2_linux_amd64.tar.gz",
           "size": 3749053,
           "sha256": "362c3b356f9a6d5fe4953f10fd13f33735447eac2c9320fa404d68619514c87e",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.2/bothy_2026.11.2_linux_amd64.tar.gz"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.2/bothy_2026.11.2_linux_amd64.tar.gz"
         },
         {
           "name": "bothy_2026.11.2_linux_arm64.tar.gz",
           "size": 3366677,
           "sha256": "b7eaf1cd191ce3f216ab777fb03be80f01d110babc6afc02c4196172fe7c8e23",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.2/bothy_2026.11.2_linux_arm64.tar.gz"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.2/bothy_2026.11.2_linux_arm64.tar.gz"
         },
         {
           "name": "bothy_2026.11.2_windows_amd64.zip",
           "size": 3841782,
           "sha256": "7b6368d0069d7cd85250ceb8601ddbb2cdf5194c04bbb5fd9808697a2e6fad2a",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.2/bothy_2026.11.2_windows_amd64.zip"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.2/bothy_2026.11.2_windows_amd64.zip"
         },
         {
           "name": "bothy_2026.11.2_windows_arm64.zip",
           "size": 3412485,
           "sha256": "9aa1e2cc1b9bb05f251562cf12d32fc8cf25641063a6135d5cacd3c53d028c4c",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.2/bothy_2026.11.2_windows_arm64.zip"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.2/bothy_2026.11.2_windows_arm64.zip"
         },
         {
           "name": "checksums.txt",
           "size": 694,
           "sha256": "0b97724f81b7b4d9dcbac8d5fdbb270adbe3ed760a518ae1564eb97eb8b72c6f",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.2/checksums.txt"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.2/checksums.txt"
         },
         {
           "name": "release-manifest.json",
           "size": 4268,
           "sha256": "a22e8954f9623bde230d0f505fc0f9aeb6621fccc3e29497d9a901738199f6a5",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.2/release-manifest.json"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.2/release-manifest.json"
         }
       ],
       "manifest": {
@@ -113,7 +733,7 @@
       "version": "2026.11.1",
       "name": "Bothy v2026.11.1",
       "date": "2026-11-17",
-      "url": "https://github.com/YehudaBriskman/Bothy/releases/tag/v2026.11.1",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v2026.11.1",
       "changes": [
         {
           "title": "docs(plans): record the owner's acceptance of D15-D28",
@@ -202,49 +822,49 @@
           "name": "bothy_2026.11.1_darwin_amd64.tar.gz",
           "size": 3806203,
           "sha256": "3dd31aa39b58c71ad80c040094679610d74af928b1a4199f20d6a349543ad9ef",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.1/bothy_2026.11.1_darwin_amd64.tar.gz"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.1/bothy_2026.11.1_darwin_amd64.tar.gz"
         },
         {
           "name": "bothy_2026.11.1_darwin_arm64.tar.gz",
           "size": 3493439,
           "sha256": "61c700ae405844bcb9957c9aa11182fcfe6f9e656635604db3b960805de14904",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.1/bothy_2026.11.1_darwin_arm64.tar.gz"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.1/bothy_2026.11.1_darwin_arm64.tar.gz"
         },
         {
           "name": "bothy_2026.11.1_linux_amd64.tar.gz",
           "size": 3745136,
           "sha256": "add76bd1a8280d4c92a0cb16fd7c3125da5d39923235129a40d174e50739e253",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.1/bothy_2026.11.1_linux_amd64.tar.gz"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.1/bothy_2026.11.1_linux_amd64.tar.gz"
         },
         {
           "name": "bothy_2026.11.1_linux_arm64.tar.gz",
           "size": 3363025,
           "sha256": "ecc717df523fd4e6c573fba3e159a9aaa132bdcacfa9bc88644b1bc49b0acfc9",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.1/bothy_2026.11.1_linux_arm64.tar.gz"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.1/bothy_2026.11.1_linux_arm64.tar.gz"
         },
         {
           "name": "bothy_2026.11.1_windows_amd64.zip",
           "size": 3837815,
           "sha256": "896a1933bc98b940858b1c72b3ad6afc5587f6a301550abf8b8d9039902ae5b6",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.1/bothy_2026.11.1_windows_amd64.zip"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.1/bothy_2026.11.1_windows_amd64.zip"
         },
         {
           "name": "bothy_2026.11.1_windows_arm64.zip",
           "size": 3409986,
           "sha256": "bb694ab470a83d2907098156dff50a749d24ac1870b7c237f55383774c5b6c01",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.1/bothy_2026.11.1_windows_arm64.zip"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.1/bothy_2026.11.1_windows_arm64.zip"
         },
         {
           "name": "checksums.txt",
           "size": 606,
           "sha256": "21d450f88e85eef1af9e7c97950ad253634fdf413e63a1039f97012b496cecf8",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.1/checksums.txt"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.1/checksums.txt"
         },
         {
           "name": "release-manifest.json",
           "size": 4268,
           "sha256": "4fd7e8e0416207fc145b0f449c43b12e089b772276dae6eb974a16d67819db6d",
-          "url": "https://github.com/YehudaBriskman/Bothy/releases/download/v2026.11.1/release-manifest.json"
+          "url": "https://github.com/BothyBox/bothy/releases/download/v2026.11.1/release-manifest.json"
         }
       ],
       "manifest": {
@@ -263,7 +883,7 @@
       "version": "2026.11.0",
       "name": "Bothy v2026.11.0",
       "date": "2026-11-16",
-      "url": "https://github.com/YehudaBriskman/Bothy/releases/tag/v2026.11.0",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v2026.11.0",
       "changes": [
         {
           "title": "fix(upgrade): our own images are rebuilt on upgrade - and CI proves it",
@@ -690,7 +1310,7 @@
       "version": "2026.9.0",
       "name": "Bothy v2026.9.0",
       "date": "2026-09-18",
-      "url": "https://github.com/YehudaBriskman/Bothy/releases/tag/v2026.9.0",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v2026.9.0",
       "changes": [
         {
           "title": "docs(plans): the master plan for all fourteen open issues",
@@ -897,7 +1517,7 @@
       "version": "2026.8.1",
       "name": "Bothy v2026.8.1",
       "date": "2026-08-19",
-      "url": "https://github.com/YehudaBriskman/Bothy/releases/tag/v2026.8.1",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v2026.8.1",
       "changes": [],
       "compareUrl": null,
       "assets": [],

@@ -6,6 +6,9 @@ import { localePrefix } from '../i18n/locales.ts';
 import { formatDate } from '../lib/format.ts';
 import type { PageContext } from '../page-context.ts';
 
+/** The releases whose changes are written on the page; an older one links to its release page, so the page stops growing. */
+const LISTED = 3;
+
 export function Changelog({ ctx }: { ctx: PageContext }) {
   const { t, locale, feed } = ctx;
   const c = t.changelog;
@@ -74,7 +77,7 @@ export function Changelog({ ctx }: { ctx: PageContext }) {
                         ) : null}
                       </p>
                       <h3 className="visually-hidden">{c.changes}</h3>
-                      {r.changes.length ? (
+                      {idx >= LISTED ? null : r.changes.length ? (
                         <ul className="changes">
                           {r.changes.map((ch) => (
                             <li key={ch.pr}>
