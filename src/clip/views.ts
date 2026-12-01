@@ -78,7 +78,7 @@ ${toast(16.4, 18.0, c.restarted)}${toast(37.0, 38.5, c.copied)}`;
 function filesView(): string {
   return `<div class="nv-files"><div class="fl-side"><div class="cv-search" data-h="fsearch"><i class="cv-ic">&#8981;</i>${typed('f-fs', 'fs', 'ports', 45.4, 0.8, c.searchNotes)}</div><ul class="nv-tree"><li data-m="">README.md</li><li data-h="folder" data-m="" data-when="exp:0" class="d">&#9656; setup</li><li data-m="" data-when="exp:1" class="d">&#9662; setup</li><li class="nv-ind ch" data-h="note-first" data-when="exp:1" data-sel="first">first-run.md</li><li class="nv-ind ch" data-h="note-ports" data-when="exp:1" data-sel="ports" data-m="">ports.md</li><li>&#9656; journal</li><li>recipes.md</li></ul></div>
 <div class="nv-doc"><p class="dc-empty">${c.pick}</p>
-<div class="dc sw" data-when="doc:first"><p class="nv-h">First run</p><p>Bothy asks Docker what is running and lists it as <b>services</b>. It does not change those containers.</p><p><code translate="no" dir="ltr">docker compose ps</code></p><p><span class="nv-pill">${v.readOnly}</span></p></div>
+<div class="dc sw" data-when="doc:first"><p class="nv-h">First run</p><p>BothyBox asks Docker what is running and lists it as <b>services</b>. It does not change those containers.</p><p><code translate="no" dir="ltr">docker compose ps</code></p><p><span class="nv-pill">${v.readOnly}</span></p></div>
 <div class="dc sw" data-when="doc:ports"><p class="nv-h">Ports</p><p>The example box publishes <b>8081</b> for Notes web and <b>8090</b> for the wiki. Nothing else is open.</p><p><span class="nv-pill">${v.readOnly}</span></p></div></div></div>`;
 }
 

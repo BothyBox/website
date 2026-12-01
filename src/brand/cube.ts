@@ -1,8 +1,8 @@
 /**
  * The BothyBox mark: the Cube icon (an isometric box, a B on each visible side, an amber lid) and the drawn
- * "BothyBox" wordmark. Chosen by the owner on 2026-11-18 from the gallery in public/brand-mock/ (concept "Cube",
- * loader "Cube"; docs/plans/thin-bothy/brand-options.md). Every shape is a hand-built geometric path ported from
- * public/brand-mock/concepts.js: no font is converted or embedded, so no font licence applies.
+ * "BothyBox" wordmark. Chosen by the owner on 2026-11-18 (concept "Cube",
+ * loader "Cube"). Every shape is a hand-built geometric path:
+ * no font is converted or embedded, so no font licence applies.
  *
  * One source for every use: the header and footer lockup (components/Brand.tsx), the first-visit splash
  * (brand/splash.ts), and the favicon, home-screen icons and share cards (scripts/og.mjs). Plain strings and numbers,

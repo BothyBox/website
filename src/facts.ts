@@ -45,7 +45,7 @@ export type ModeId = 'bivvy' | 'bothy' | 'basecamp' | 'cairn';
 export type ModeState = 'now' | 'planned';
 
 /**
- * The four sizes (names and contents from docs/plans/thin-bothy/mode-names.md). Only Bivvy is
+ * The four sizes (names and contents from docs/plans/thin-bothy/modes-and-modules.md in the product repository). Only Bivvy is
  * installable today: `bothy install` takes `--mode mini` only (section 15, "mode changes are not offered").
  * A mode flips to 'now' only when a stock release installs it in the lab, not before.
  * `measured` is true only where a lab figure exists.

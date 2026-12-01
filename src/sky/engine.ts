@@ -1,4 +1,4 @@
-// The live sky: raw WebGL2, no dependencies, no request to another origin. Ported from public/sky-spike/sky.js
+// The live sky: raw WebGL2, no dependencies, no request to another origin. Ported from the approved sky prototype
 // (owner-approved look: clouds, sun, horizon glow, lit words, hour table, wake physics). What changed is the
 // frame around it, not the look: it draws into the hero instead of the page, it is a lazy island, and it is
 // guarded (capability probe, Save-Data, off-screen and hidden stop, governor down to the still).

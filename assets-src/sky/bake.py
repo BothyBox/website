@@ -1,6 +1,6 @@
 import numpy as np, sys, os, io, json
 from PIL import Image
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sky-spike'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from hdr import read_hdr, view, tonemap
 
 # name -> (src, yaw, pitch, fov_desktop, fov_phone, pitch_phone, p60 target, kind)

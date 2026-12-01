@@ -1,6 +1,6 @@
 /*
  * The sky in the hero (build plan S3): where the still sits, how the live canvas fades over it, how the words are lit,
- * and the dial. Ported from public/sky-spike/index.html (owner-approved look); the still itself is sky-still.css.
+ * and the dial. Ported from the approved sky prototype (owner-approved look); the still itself is sky-still.css.
  * Logical properties only (verify-dist.sh refuses the physical ones).
  *
  * Layers, bottom to top: the section's own gradient (the floor), `.sky-still` (the photograph for the hour, chosen by

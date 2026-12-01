@@ -46,12 +46,11 @@ export const LIMITS = {
   'css / all stylesheets': 39, // 38.6 with clip.css (+3.0 KB gz, lazy chunk, not in any first load); // 35.4 with the live mocks' css; 34.2 with reading.css and the sizes/install rework; // 30.5: main's 27.7 plus styles/chosen.css (+1.8) and the outline wordmark; // 27.7; 24.3 before home-sections.css (3.4 KB: hill, rail, band, photo drift, reveal states)
   'images / lazy on home': 121, // 104.4 (three scene backdrops and the <picture> still)
   'search index': 43, // 37.0
-  'dev pages (sky-spike, scene-mock, brand-mock, section-mock), raw': 1150, // 994.2 (748, then + section-mock gallery 167.5, 2026-11-19)
   'share cards and icons (og/, icons, manifest), raw': 343, // 297.9 (S10, 2026-11-18)
-  'dist total without share cards and icons, raw': 2560, // 1889; 1905.5 after S10; 2216.2 with the section-mock gallery (dev page, 2026-11-19)
+  'dist total without share cards and icons, raw': 2560,
 };
 
-/** The sky design's production first-paint budgets (website-sky-design.md, "Budgets"). Advisory. */
+/** The sky design's production first-paint budgets ("Budgets"). Advisory. */
 export const DESIGN = { 'first load / desktop': 120, 'first load / phone': 60 };
 
 const gz = (buf) => gzipSync(buf).length; // zlib level 6: what nginx, Pages and most CDNs send
@@ -204,12 +203,9 @@ export function measure(dist, limits = LIMITS) {
 
   const all = walk(dist);
   const inDir = (p, d) => p.startsWith(join(dist, d) + sep);
-  const shipped = all.filter(
-    (p) => !inDir(p, 'sky-spike') && !inDir(p, 'scene-mock') && !inDir(p, 'brand-mock') && !inDir(p, 'section-mock'),
-  );
   const sum = (list) => list.reduce((n, p) => n + size(p).gz, 0);
-  add('js / all shipped scripts', sum(shipped.filter((p) => p.endsWith('.js'))));
-  add('css / all stylesheets', sum(shipped.filter((p) => p.endsWith('.css'))));
+  add('js / all shipped scripts', sum(all.filter((p) => p.endsWith('.js'))));
+  add('css / all stylesheets', sum(all.filter((p) => p.endsWith('.css'))));
   add(
     'images / lazy on home',
     [...lazyHomeImages].reduce((n, p) => n + size(p).gz, 0),
@@ -217,14 +213,6 @@ export function measure(dist, limits = LIMITS) {
   );
   const idx = join(dist, 'search-index.json');
   if (existsSync(idx)) add('search index', size(idx).gz);
-  const dev = all.filter(
-    (p) => inDir(p, 'sky-spike') || inDir(p, 'scene-mock') || inDir(p, 'brand-mock') || inDir(p, 'section-mock'),
-  );
-  add(
-    'dev pages (sky-spike, scene-mock, brand-mock, section-mock), raw',
-    dev.reduce((n, p) => n + size(p).raw, 0),
-    `${dev.length} files`,
-  );
   // Share cards, home-screen icons and the manifest: fetched by a link unfurler or an "add to home screen", never by
   // a page load. Their own row here; each OG card is also capped by check:seo (120 KB).
   const share = all.filter(

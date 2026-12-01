@@ -1,7 +1,7 @@
 {
   "generator": "site/scripts/og.mjs (npm run og)",
-  "generated": "2026-11-20",
-  "renderer": "Chromium 157.0.8103.15 via playwright-core, deviceScaleFactor 1, JPEG quality 84",
+  "generated": "2026-12-01",
+  "renderer": "Chromium 159.0.8154.6 via playwright-core, deviceScaleFactor 1, JPEG quality 84",
   "font": "font stack: 'Ubuntu Sans', 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', system-ui, Ubuntu, Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; resolved on the generating machine by fc-match to UbuntuSans[wdth,wght].ttf: \"Ubuntu Sans\" \"ExtraBold\"",
   "licence": "The photographs are CC0 1.0 (public/sky/PROVENANCE.json). The mark, words and layout are this repository’s, MIT.",
   "contrast": "WCAG 2.2 and APCA Lc against the pixels behind each line with the words hidden, worst 5 percent tail, floors 4.5:1 and Lc 60 (scripts/check-sky.mjs)",
@@ -11,11 +11,11 @@
       "file": "home.jpg",
       "width": 1200,
       "height": 630,
-      "bytes": 53861,
-      "sha256": "27852aa0188c2ca8e3858119805c4c56e8bf9c947d986807bab8bbe677c7f486",
+      "bytes": 51166,
+      "sha256": "66108a31732336cbb7c0ccf2560d22b7255dbcd18bdb3234f34d96278fc385f3",
       "photo": "public/sky/dusk-desk.webp (see public/sky/PROVENANCE.json, key \"dusk\")",
       "heading": "BothyBox",
-      "line": "A free shelter in the hills, for your machine.",
+      "line": "One box. Nothing hidden.",
       "contrast": [
         {
           "text": "BothyBox",
@@ -24,9 +24,9 @@
           "ok": true
         },
         {
-          "text": "A free shelter in the hills, for your machine.",
-          "wcag": 7.88,
-          "apcaLc": 84.9,
+          "text": "One box. Nothing hidden.",
+          "wcag": 12.86,
+          "apcaLc": 94.2,
           "ok": true
         },
         {
@@ -47,10 +47,10 @@
       "file": "install.jpg",
       "width": 1200,
       "height": 630,
-      "bytes": 57128,
-      "sha256": "7e002f79c6d86a73e5d8b68562ec3d2847b3d42c99b03c94c12999e6a2b77937",
+      "bytes": 60164,
+      "sha256": "434fb36b556be808dbe14995c0bd79723c2643ad1cc09d82e1c8b776dad951e7",
       "photo": "public/sky/day-desk.webp (see public/sky/PROVENANCE.json, key \"day\")",
-      "heading": "Install Bothy",
+      "heading": "Install BothyBox",
       "line": "The release binary or a source checkout. Tested in our lab on Linux amd64 with Docker.",
       "contrast": [
         {
@@ -60,9 +60,9 @@
           "ok": true
         },
         {
-          "text": "Install Bothy",
-          "wcag": 13.41,
-          "apcaLc": 94.8,
+          "text": "Install BothyBox",
+          "wcag": 12.92,
+          "apcaLc": 94.3,
           "ok": true
         },
         {
@@ -89,10 +89,10 @@
       "file": "docs.jpg",
       "width": 1200,
       "height": 630,
-      "bytes": 57136,
-      "sha256": "9d24619ca756f1e5614842be8319cbd23af917cf401d043ebcc3512f236bb8a2",
+      "bytes": 60489,
+      "sha256": "9faccb13ef1418ea60e539bb29ae2e3ba3ae2a6bb580ed9ce9d2f065d0359089",
       "photo": "public/sky/day-desk.webp (see public/sky/PROVENANCE.json, key \"day\")",
-      "heading": "Bothy documentation",
+      "heading": "BothyBox documentation",
       "line": "The guide, rendered from the Markdown in the repository.",
       "contrast": [
         {
@@ -102,9 +102,9 @@
           "ok": true
         },
         {
-          "text": "Bothy documentation",
-          "wcag": 9.34,
-          "apcaLc": 88.5,
+          "text": "BothyBox documentation",
+          "wcag": 13.26,
+          "apcaLc": 94.6,
           "ok": true
         },
         {
@@ -131,10 +131,10 @@
       "file": "about.jpg",
       "width": 1200,
       "height": 630,
-      "bytes": 60196,
-      "sha256": "73fd22d9a718c668f29979d56a97125053af19efd4435f3976ebefb445e1b849",
+      "bytes": 62915,
+      "sha256": "ea70104f3ea6a6496ca0f66bae5062813be03f5ff0e7a7567f284b98c6222e15",
       "photo": "public/sky/dusk-desk.webp (see public/sky/PROVENANCE.json, key \"dusk\")",
-      "heading": "About Bothy",
+      "heading": "About BothyBox",
       "line": "Where the name comes from, and how the software and this site are made.",
       "contrast": [
         {
@@ -144,9 +144,9 @@
           "ok": true
         },
         {
-          "text": "About Bothy",
-          "wcag": 11.85,
-          "apcaLc": 93,
+          "text": "About BothyBox",
+          "wcag": 10.37,
+          "apcaLc": 90.6,
           "ok": true
         },
         {
@@ -173,10 +173,10 @@
       "file": "changelog.jpg",
       "width": 1200,
       "height": 630,
-      "bytes": 50532,
-      "sha256": "bdee3d2cfb97c6c093df19d4fefd30273ae34a5a36bcb4092f218601ddff2c4e",
+      "bytes": 53210,
+      "sha256": "821ddef224c089fc5402b1df3835f0022678f5aac9287cbb71f3222ba17d03e7",
       "photo": "public/sky/day-desk.webp (see public/sky/PROVENANCE.json, key \"day\")",
-      "heading": "Bothy releases",
+      "heading": "BothyBox releases",
       "line": "Every release and its notes, from the repository.",
       "contrast": [
         {
@@ -186,9 +186,9 @@
           "ok": true
         },
         {
-          "text": "Bothy releases",
-          "wcag": 12.04,
-          "apcaLc": 93.3,
+          "text": "BothyBox releases",
+          "wcag": 9.58,
+          "apcaLc": 89,
           "ok": true
         },
         {

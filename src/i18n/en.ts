@@ -23,10 +23,10 @@ import type { ModeId, ProvenId, UnprovenId } from '../facts.ts';
 
 export const en = {
   meta: {
-    siteTitle: 'Bothy',
-    tagline: 'A small console for the machine you run things on',
+    siteTitle: 'BothyBox',
+    tagline: 'One box. Nothing hidden.',
     description:
-      'Bothy is a self-hosted console for one machine. Install it from a single download, the way you install an app. This site shows what works today, and says what does not yet.',
+      'BothyBox is a self-hosted console for one machine. Install it from a single download, the way you install an app. This site shows what works today, and says what does not yet.',
   },
 
   nav: {
@@ -73,14 +73,14 @@ export const en = {
   },
 
   footer: {
-    line: 'Bothy is open source. This site is built from the same repository as the software.',
-    description: 'A small console for the machine you run things on. Free and open source.',
+    line: 'BothyBox is open source. This site is built from the same repository as the software.',
+    description: 'Home for everything you run. Free and open source.',
     version: (v: string) => `Newest release: ${v}`,
     build: 'No scripts from other sites, no analytics, no cookies.',
     source: 'Source',
     releases: 'Releases on GitHub',
     security: 'Security policy',
-    github: 'Bothy on GitHub',
+    github: 'BothyBox on GitHub',
     releasesIcon: 'Releases',
     copyright: (year: string) => `© ${year} Yehuda Briskman. Released under the MIT licence.`,
     cols: {
@@ -107,7 +107,7 @@ export const en = {
   cta: {
     heading: 'Give your machine a shelter.',
     soft: 'Free, open, and plain about it.',
-    primary: 'Install Bothy',
+    primary: 'Install BothyBox',
     secondary: 'Read the docs',
     fine: 'Tested in our lab on Linux amd64 with Docker and Compose. Bivvy, the smallest size, is the one that installs today; everything else is listed as not shown.',
     /** The last thing on a page before the wordmark: one proven line, said once. */
@@ -115,19 +115,19 @@ export const en = {
   },
 
   home: {
-    title: 'BothyBox: a free shelter in the hills, for your machine',
+    title: 'BothyBox: one box, nothing hidden',
     chapterNav: 'The story, chapter by chapter',
     chapterNames: ['The sky', 'One console', 'What is inside', 'Four sizes', 'Install', 'Leave it as you found it'],
     hero: {
       heading: 'BothyBox',
-      line: 'A free shelter in the hills, for your machine.',
-      lede: 'A bothy is an unlocked mountain hut that anyone may use, kept up by the people who use it. Bothy is software with the same manners: one console for the machine you run things on, free and open source.',
-      primary: 'Install Bothy',
+      line: 'One box. Nothing hidden.',
+      lede: 'A bothy is an unlocked mountain hut that anyone may use, kept up by the people who use it. BothyBox is software with the same manners: one console for the machine you run things on, free and open source.',
+      primary: 'Install BothyBox',
       secondary: 'Read the docs',
       skipInstall: 'Skip to install',
       skipDescent: 'Skip the descent',
       badge: 'Installs on Linux with Docker',
-      sub: 'One console for the machine you run things on. Free and open source.',
+      sub: 'Home for everything you run. Free and open source.',
       cue: 'Read the story',
       footnote:
         'The sky behind this page follows the hour on your device’s clock, and nothing about it leaves your browser; with no script it is a still picture chosen by your light or dark setting. This page makes no request to another site and sets no cookie.',
@@ -154,7 +154,7 @@ export const en = {
     hut: {
       heading: 'One console for one machine',
       lines: [
-        'Bothy is one web console for one machine.',
+        'BothyBox is one web console for one machine.',
         'It shows what Docker runs, and your notes.',
         'Free and open source, under the MIT licence.',
       ],
@@ -178,7 +178,7 @@ export const en = {
           title: 'Files',
           body: 'Every document on the machine, read straight from the disk it lives on. The reader never writes; editing is a separate page.',
           page: 'files',
-          link: 'Bothy Files',
+          link: 'BothyBox Files',
         },
         {
           title: 'Roles',
@@ -228,7 +228,7 @@ export const en = {
         basecamp: {
           name: 'Basecamp',
           tagline: 'everything before the climb',
-          body: 'Bothy plus dashboards, single sign-on, a database and a cluster view.',
+          body: 'BothyBox plus dashboards, single sign-on, a database and a cluster view.',
           note: '',
         },
         cairn: {
@@ -360,8 +360,8 @@ export const en = {
       rerunLabel: 'Run the example dry run again',
     },
     overview: {
-      title: 'One page for the machine',
-      lead: '**See what is running.** Bothy asks Docker what is up and shows it on one page, with nothing to register by hand.',
+      title: 'The list writes itself',
+      lead: '**See what is running.** BothyBox asks Docker what is up and shows it on one page, with nothing to register by hand.',
       panel: 'Overview',
       rows: [
         { name: 'edge', sub: 'serves the pages' },
@@ -379,7 +379,7 @@ export const en = {
       rows: ['README.md', 'runbook.md', 'ports.md'],
       readOnly: 'Writing',
       foot: 'The reader is read-only by design.',
-      link: 'Bothy Files',
+      link: 'BothyBox Files',
     },
     checks: {
       title: 'It checks before it changes anything',
@@ -421,9 +421,9 @@ export const en = {
   },
 
   about: {
-    title: 'About Bothy',
+    title: 'About BothyBox',
     description:
-      'Where the name comes from, what Bothy is, how it is made and what this site does with your visit: nothing.',
+      'Where the name comes from, what BothyBox is, how it is made and what this site does with your visit: nothing.',
     eyebrow: 'About',
     heading: 'A shelter, kept by the people who use it.',
     nameEyebrow: 'The name',
@@ -437,11 +437,11 @@ export const en = {
   },
 
   install: {
-    title: 'Install Bothy',
+    title: 'Install BothyBox',
     description:
-      'Two ways to install Bothy: the bothy binary from a release, with its checksums and attestation commands, or a source checkout. What was tested, what was not, how to uninstall.',
+      'Two ways to install BothyBox: the bothy binary from a release, with its checksums and attestation commands, or a source checkout. What was tested, what was not, how to uninstall.',
     eyebrow: 'Linux amd64 with Docker',
-    heading: 'Install Bothy',
+    heading: 'Install BothyBox',
     lede: 'Two ways in. The release binary is the one that has been tested end to end: Linux amd64 with Docker. Run everything below as your normal user.',
     release: {
       latest: (v: string, date: string) => `Newest release: ${v}, published ${date}.`,
@@ -577,7 +577,7 @@ export const en = {
 
   docs: {
     title: 'Documentation',
-    description: 'The Bothy guide, rendered from the Markdown in the repository.',
+    description: 'The BothyBox guide, rendered from the Markdown in the repository.',
     eyebrow: 'The guide',
     heading: 'Documentation',
     lede: 'These pages are the repository’s own guide, rendered from the same Markdown files. Where a page links to a file that is not part of the guide, the link goes to the source on GitHub.',
@@ -615,7 +615,7 @@ export const en = {
 
   changelog: {
     title: 'Releases',
-    description: 'Every Bothy release, from the repository’s release notes.',
+    description: 'Every BothyBox release, from the repository’s release notes.',
     eyebrow: 'Changelog',
     heading: 'Releases',
     lede: 'Built from the repository’s GitHub release notes when this site was built. A version listed here has a release page and files you can download.',
@@ -647,7 +647,7 @@ export const en = {
       'What this site aims for (WCAG 2.2 AA), what was tested and how, the limits we know of, and how to report a barrier.',
     eyebrow: 'This site',
     heading: 'Accessibility',
-    lede: 'This site should work for everyone who wants to read about Bothy or install it: by keyboard, with a screen reader, zoomed in, with motion reduced, in high contrast mode and with no script at all. This page says what we aim for, what was checked, and what we know is not yet good enough.',
+    lede: 'This site should work for everyone who wants to read about BothyBox or install it: by keyboard, with a screen reader, zoomed in, with motion reduced, in high contrast mode and with no script at all. This page says what we aim for, what was checked, and what we know is not yet good enough.',
     updated: 'Last reviewed: 21 November 2026.',
     sections: [
       {
@@ -751,7 +751,7 @@ export const en = {
         id: 'software',
         heading: 'The software is a separate matter',
         paras: [
-          'Bothy itself runs on your own machine. This page does not describe what it stores there; the documentation does.',
+          'BothyBox itself runs on your own machine. This page does not describe what it stores there; the documentation does.',
         ],
         items: [],
       },

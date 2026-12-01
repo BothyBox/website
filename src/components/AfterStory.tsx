@@ -45,7 +45,7 @@ export function AfterStory({ ctx, mid, end }: { ctx: PageContext; mid?: ReactNod
         <ul className="cards cards-2" data-hs>
           <li className="hs-rise" style={i(0)}>
             <article className="card hs-photocard" aria-labelledby="get-ov-h">
-              <Photo src="scene-mock/img/cumulus-desk.avif" drift="a">
+              <Photo src="story/cumulus-desk.avif" drift="a">
                 <div className="mini hs-float" data-mock="overview">
                   <p className="mini-head">
                     <span>{a.overview.panel}</span>
@@ -111,7 +111,7 @@ export function AfterStory({ ctx, mid, end }: { ctx: PageContext; mid?: ReactNod
           </li>
           <li className="hs-rise" style={i(1)}>
             <article className="card hs-photocard" aria-labelledby="get-fi-h">
-              <Photo src="scene-mock/img/twilight-desk.avif" drift="b">
+              <Photo src="story/twilight-desk.avif" drift="b">
                 <div className="mini hs-float" data-mock="files">
                   <p className="mini-head">
                     <span>{a.files.panel}</span>

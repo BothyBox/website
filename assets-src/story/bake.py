@@ -1,9 +1,9 @@
-"""Bakes the sky-scene gallery photographs (slice S6, "Sky scenes") from Poly Haven pure-sky HDRIs (CC0 1.0).
+"""Bakes the story backdrops from Poly Haven pure-sky HDRIs (CC0 1.0).
 
 Usage (RAW is a folder with the 4k .hdr files; OUT receives <key>-desk.avif and report.json):
-    RAW=raw OUT=../../../public/scene-mock/img uv run --with pillow --with numpy python bake.py [avif_byte_target]
+    RAW=raw OUT=../../public/story uv run --with pillow --with numpy python bake.py [avif_byte_target]
 
-Same recipe as site/assets-src/sky/bake.py (a flat rectilinear view of the equirectangular HDR, a fixed exposure
+Same recipe as assets-src/sky/bake.py (a flat rectilinear view of the equirectangular HDR, a fixed exposure
 chosen so the 60th percentile of luminance lands at p60, a soft-shoulder tone map, AVIF searched down to the byte
 target). Only the views differ: they look at the horizon (pitch 14 to 22 degrees) instead of away from it, so the
 skyline of each scene is a real cloud edge or a real glow band, not a drawn one. Nothing here draws a cloud.
@@ -18,17 +18,13 @@ import sys
 import numpy as np
 from PIL import Image
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'assets-src', 'sky-spike'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sky'))
 from hdr import read_hdr, view, tonemap  # noqa: E402
 
 # key -> (poly haven id, yaw, pitch, fov, p60 target)
 SCENES = {
-    'glow': ('syferfontein_1d_clear_puresky', 125, 20, 84, 0.34),
     'cumulus': ('table_mountain_1_puresky', 85, 19, 84, 0.30),
     'deck': ('evening_road_01_puresky', 70, 18, 84, 0.32),
-    'dawn': ('kloppenheim_01_puresky', 22, 18, 84, 0.34),
-    'storm': ('wasteland_clouds_puresky', 55, 19, 84, 0.28),
-    'cirrus': ('rocky_ridge_puresky', 112, 22, 84, 0.32),
     'twilight': ('qwantani_dusk_2_puresky', 20, 18, 84, 0.34),
 }
 target = int(sys.argv[1]) if len(sys.argv) > 1 else 31000

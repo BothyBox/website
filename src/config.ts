@@ -39,7 +39,7 @@ export const X_URL = 'https://x.com/yehudabriskman';
 export const X_HANDLE = '@yehudabriskman';
 export const RELEASES_URL = `${REPO_URL}/releases`;
 
-export const SITE_NAME = 'Bothy';
+export const SITE_NAME = 'BothyBox';
 
 /** A site-relative path (`/install/`) as an href under the configured base. */
 export function href(path: string): string {

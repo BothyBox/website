@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
+// @ts-expect-error plain .mjs without types
+import { checkAssets } from '../../scripts/check-assets.mjs';
 import { SCENES, sceneOpacity } from './scenes.ts';
 
 const pub = (p: string) => fileURLToPath(new URL(`../../public/${p}`, import.meta.url));
@@ -27,7 +29,7 @@ test('scenes are shown one after another with a hand-over, in chapter order', ()
 });
 
 test('scene photographs exist, are small, and have a CC0 provenance entry', () => {
-  const prov = JSON.parse(readFileSync(pub('scene-mock/img/PROVENANCE.json'), 'utf8')) as {
+  const prov = JSON.parse(readFileSync(pub('story/PROVENANCE.json'), 'utf8')) as {
     photos: { files: { file: string; bytes: number }[]; licence: string }[];
   };
   for (const s of SCENES) {
@@ -38,6 +40,11 @@ test('scene photographs exist, are small, and have a CC0 provenance entry', () =
     assert.equal(entry.licence, 'CC0-1.0');
     assert.ok(entry.files.find((f) => f.file === name)!.bytes < 40 * 1024);
   }
+});
+
+test('every story photograph matches its provenance and fits the byte budget', () => {
+  const check = checkAssets as (dir?: string) => string[];
+  assert.deepEqual(check(pub('story')), []);
 });
 
 test('the story stylesheet draws no hard edge between chapters', () => {

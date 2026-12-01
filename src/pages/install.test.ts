@@ -70,7 +70,7 @@ test('the install page promises nothing about an unproven topic without a qualif
 });
 
 test('the sentence rule catches a promise', () => {
-  assert.ok(unqualified('Bothy runs on arm64.').length);
+  assert.ok(unqualified('BothyBox runs on arm64.').length);
   assert.ok(unqualified('Works on WSL and macOS.').length);
   assert.ok(unqualified('k3s is supported.').length);
   assert.equal(unqualified('Running on arm64 has never been tried.').length, 0);

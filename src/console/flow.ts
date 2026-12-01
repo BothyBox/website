@@ -1,5 +1,5 @@
 /**
- * The demo the scroll plays: a short story of using Bothy, written as DATA (BEATS) so a beat is one entry to add.
+ * The demo the scroll plays: a short story of using BothyBox, written as DATA (BEATS) so a beat is one entry to add.
  * Each beat names the view it shows, the words under the frame, and what happens inside it; the driver
  * (src/story/console.ts) only reads this list. Every beat shows something the product does (docs/guide):
  *
@@ -8,7 +8,7 @@
  *   services  the table of everything found: state, ports, image                              the-console.md
  *   detail    open one service: its state and the verbs it offers (restart, stop)            the-console.md
  *   health    the health strip's numbers, and a CPU line (Prometheus vitals)                  the-console.md
- *   files     Bothy Files: a note rendered as a document                                      files.md
+ *   files     BothyBox Files: a note rendered as a document                                      files.md
  *   modules   `bothy module add node-metrics`, then the module list with its memory          cli: module add
  *
  * The frame is fixtures only; nothing here is live and the badge on the frame says so.
@@ -109,7 +109,7 @@ export function renderLogin(): string {
   return [
     '<div class="cf-panel cf-panel-login" role="group" aria-label="Sign in">',
     '<div class="cf-login">',
-    '<p class="cf-login-mark" translate="no">Bothy</p>',
+    '<p class="cf-login-mark" translate="no">BothyBox</p>',
     '<p class="cf-login-h">Sign in</p>',
     '<div class="cf-field"><span class="cf-field-l">Username</span>',
     `<span class="cf-field-v" data-type="${esc(LOGIN.user)}" dir="ltr"><span class="cf-typed"></span><i class="cf-caret"></i></span></div>`,

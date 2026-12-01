@@ -45,7 +45,7 @@ export function Motion() {
                 <i />
               </span>
               <span className="cv-tab on" data-h="tab-bothy">
-                Bothy
+                BothyBox
               </span>
               <span className="cv-tab" data-when="g2:1" data-h="tab-grafana">
                 Grafana

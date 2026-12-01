@@ -32,7 +32,7 @@ sections=$(grep -o '"id"\|"h"' dist/search-index.json | wc -l)
 # (and nothing is allowed by 'unsafe-inline' for scripts), so an injected script would not run.
 node -e "
 const fs=require('fs'),cr=require('crypto'),path=require('path');let bad=0,n=0;
-(function walk(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);if(fs.statSync(p).isDirectory()){if(/^(sky-spike|scene-mock|brand-mock|section-mock)\$/.test(f))continue;walk(p);}else if(f.endsWith('.html')){n++;const h=fs.readFileSync(p,'utf8');
+(function walk(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);if(fs.statSync(p).isDirectory()){walk(p);}else if(f.endsWith('.html')){n++;const h=fs.readFileSync(p,'utf8');
 const m=h.match(/<meta http-equiv=\"Content-Security-Policy\" content=\"([^\"]*)\"/);if(!m){console.log('::error::'+p+': no Content-Security-Policy meta');bad++;continue;}
 const csp=m[1].replace(/&#39;/g,\"'\");const sc=(csp.match(/script-src([^;]*)/)||[,''])[1];
 if(/unsafe-inline|unsafe-eval|\*|https?:/.test(sc)){console.log('::error::'+p+': script-src is too wide: '+sc);bad++;}
