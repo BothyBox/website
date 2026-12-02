@@ -1,21 +1,27 @@
-MIT License
+Copyright 2026 Yehuda Briskman. All rights reserved.
 
-Copyright (c) 2026 Yehuda Briskman
+This repository holds the source of bothybox.com: its code, text, design and
+pictures, and the BothyBox name and Cube mark. It is public so that you can read
+it and suggest changes. It is not licensed to you for any other use.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You may:
+- read it, and link to it and to the site;
+- fork it on GitHub, and change your fork, only to open a pull request here.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You may not, without written permission:
+- copy, reuse, republish or deploy any part of it, as a site of your own or in
+  any other product or service;
+- use the BothyBox name or the Cube mark.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Not covered by this notice:
+- The documentation pages are built from the product repository,
+  https://github.com/BothyBox/bothy, and are under its licence (FSL-1.1-MIT).
+- The sky photographs are CC0 1.0 (public/sky and public/story, PROVENANCE.json).
+- Third-party packages keep their own licences.
+
+Contributions: by opening a pull request you confirm that you wrote the change,
+or have the right to submit it, and you license it to Yehuda Briskman under the
+MIT licence, so it can be used here under these terms. You keep the copyright in
+what you wrote.
+
+To ask for permission, open an issue: https://github.com/BothyBox/website/issues

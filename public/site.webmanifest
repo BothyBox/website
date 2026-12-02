@@ -1,7 +1,7 @@
 {
   "name": "BothyBox",
   "short_name": "BothyBox",
-  "description": "Home for everything you run. Free and open source.",
+  "description": "Home for everything you run. Free to use.",
   "start_url": "./",
   "scope": "./",
   "display": "browser",

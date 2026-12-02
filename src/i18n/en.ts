@@ -73,8 +73,8 @@ export const en = {
   },
 
   footer: {
-    line: 'BothyBox is open source. This site is built from the same repository as the software.',
-    description: 'Home for everything you run. Free and open source.',
+    line: 'BothyBox is free to use, and its source is public. This site is built from the same release as the software.',
+    description: 'Home for everything you run. Free to use.',
     version: (v: string) => `Newest release: ${v}`,
     build: 'No scripts from other sites, no analytics, no cookies.',
     source: 'Source',
@@ -82,7 +82,8 @@ export const en = {
     security: 'Security policy',
     github: 'BothyBox on GitHub',
     releasesIcon: 'Releases',
-    copyright: (year: string) => `© ${year} Yehuda Briskman. Released under the MIT licence.`,
+    copyright: (year: string) =>
+      `© ${year} Yehuda Briskman. BothyBox is free to use under the Functional Source License.`,
     cols: {
       product: 'Product',
       resources: 'Resources',
@@ -97,7 +98,7 @@ export const en = {
       installing: 'Installing guide',
       source: 'Source code',
       record: 'Test record',
-      licence: 'Licence (MIT)',
+      licence: 'Licence (FSL-1.1-MIT)',
       security: 'Security policy',
       privacy: 'Privacy',
       accessibility: 'Accessibility',
@@ -121,13 +122,13 @@ export const en = {
     hero: {
       heading: 'BothyBox',
       line: 'One box. Nothing hidden.',
-      lede: 'A bothy is an unlocked mountain hut that anyone may use, kept up by the people who use it. BothyBox is software with the same manners: one console for the machine you run things on, free and open source.',
+      lede: 'A bothy is an unlocked mountain hut that anyone may use, kept up by the people who use it. BothyBox is software with the same manners: one console for the machine you run things on, free to use.',
       primary: 'Install BothyBox',
       secondary: 'Read the docs',
       skipInstall: 'Skip to install',
       skipDescent: 'Skip the descent',
       badge: 'Installs on Linux with Docker',
-      sub: 'Home for everything you run. Free and open source.',
+      sub: 'Home for everything you run. Free to use.',
       cue: 'Read the story',
       footnote:
         'The sky behind this page follows the hour on your device’s clock, and nothing about it leaves your browser; with no script it is a still picture chosen by your light or dark setting. This page makes no request to another site and sets no cookie.',
@@ -156,7 +157,7 @@ export const en = {
       lines: [
         'BothyBox is one web console for one machine.',
         'It shows what Docker runs, and your notes.',
-        'Free and open source, under the MIT licence.',
+        'Free to use. Each release turns MIT after two years.',
       ],
       guide: 'Read the guide',
     },
@@ -333,7 +334,7 @@ export const en = {
       linksLabel: 'Where to check',
       links: {
         source: { name: 'Source', note: 'All of it, in one repository.' },
-        licence: { name: 'Licence', note: 'MIT.' },
+        licence: { name: 'Licence', note: 'FSL-1.1-MIT: free to use; MIT after two years.' },
         releases: { name: 'Releases', note: 'Binaries, checksums and attestations.' },
         security: { name: 'Security policy', note: 'What is protected, and how to report a problem.' },
       },

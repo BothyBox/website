@@ -112,8 +112,8 @@ edge assumptions: it is plain files.
 
 `src/seo.ts` is one row per page: title (at most 60 characters), description (110 to 160), and which share image.
 `src/seo-head.ts` turns the row into the head: title, description, theme-color, canonical, Open Graph, Twitter card,
-icons and manifest, and on the home page JSON-LD (`WebSite` and `SoftwareApplication`: Linux, free, the repository's
-MIT licence; no rating, review or price). `npm run check:seo` (also run by `verify-dist.sh`) checks the built pages,
+icons and manifest, and on the home page JSON-LD (`WebSite` and `SoftwareApplication`: Linux, free, the product's
+FSL-1.1-MIT licence; no rating, review or price). `npm run check:seo` (also run by `verify-dist.sh`) checks the built pages,
 the sitemap, robots.txt and the 404 page against the table, and fails on a missing field or a value out of range.
 
 The share images (`public/og/*.jpg`, 1200 x 630 JPEG, under 120 KB each), `favicon.svg` and the PNG icons are drawn
@@ -147,3 +147,8 @@ bothybox.com is served by GitHub Pages, source **GitHub Actions**.
   is verified in the organisation's settings, so nobody else can claim it. The build writes `dist/CNAME` from
   `SITE_ORIGIN`.
 - To roll back, revert the commit on `main`.
+
+## Licence
+
+All rights reserved: you may read this repository and open pull requests, nothing more. See [LICENSE](LICENSE).
+The product itself, [BothyBox/bothy](https://github.com/BothyBox/bothy), is free to use under FSL-1.1-MIT.

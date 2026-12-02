@@ -16,7 +16,7 @@ import { OG_CARDS, OG_SIZE, seoFor } from './seo.ts';
 export const THEME_COLOR = '#09090c';
 
 const AUTHOR = 'Yehuda Briskman'; // the copyright holder in LICENSE, as the footer already says
-const LICENSE_URL = `${REPO_URL}/blob/main/LICENSE`; // MIT
+const LICENSE_URL = `${REPO_URL}/blob/main/LICENSE`; // the product licence, FSL-1.1-MIT
 
 /** Structured data for the home page: the site and the software, only fields that are true and checkable. */
 function jsonLd(home: string, description: string): string {
