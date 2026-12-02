@@ -67,7 +67,7 @@ function cardHtml(card) {
     ${big ? '' : `<div class="brand" data-t data-label="BothyBox lockup">${LOCKUP(26, ink, 'bs')}</div>`}
     ${big ? `<h1 class="lockup" data-t data-label="${esc(card.heading)}">${LOCKUP(92, ink, 'bh')}</h1>` : `<h1 data-t>${esc(card.heading)}</h1>`}
     <p class="line" data-t>${esc(card.line)}</p>
-    <div class="foot"><span data-t>bothybox.com</span><span data-t>Free and open source, MIT</span></div>
+    <div class="foot"><span data-t>bothybox.com</span><span data-t>Free to use</span></div>
   </div></body></html>`;
 }
 
@@ -186,7 +186,7 @@ async function main() {
       renderer: `Chromium ${version} via playwright-core, deviceScaleFactor 1, JPEG quality ${JPEG_QUALITY}`,
       font: `font stack: ${FONT}; resolved on the generating machine by fc-match to ${fonts}`,
       licence:
-        'The photographs are CC0 1.0 (public/sky/PROVENANCE.json). The mark, words and layout are this repository’s, MIT.',
+        'The photographs are CC0 1.0 (public/sky/PROVENANCE.json). The mark, words and layout are this repository’s, all rights reserved.',
       contrast: `WCAG 2.2 and APCA Lc against the pixels behind each line with the words hidden, worst 5 percent tail, floors ${FLOORS.body.wcag}:1 and Lc ${FLOORS.body.lc} (scripts/check-sky.mjs)`,
       maxBytes: OG_MAX_BYTES,
       images: out.map((o) => ({

@@ -70,7 +70,7 @@ export const SEO: Record<string, SeoEntry> = {
   '/': {
     title: 'BothyBox: one box, nothing hidden',
     description:
-      'Home for everything you run: a free, open-source console for one machine. Install it from one download and see what works today.',
+      'Home for everything you run: a console for one machine, free to use. Install it from one download and see what works today.',
     image: 'home',
   },
   '/install/': {
