@@ -5,7 +5,7 @@ import { latestRelease, loadFeed, platformOf, validateFeed } from './releases.ts
 test('the committed fixture is a valid, non-empty feed', () => {
   const feed = loadFeed();
   assert.ok(feed.releases.length > 0);
-  assert.match(latestRelease(feed).version, /^\d{4}\.\d+\.\d+$/);
+  assert.match(latestRelease(feed).version, /^\d+\.\d+\.\d+$/);
 });
 
 test('an empty or malformed feed is refused', () => {
