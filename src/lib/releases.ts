@@ -50,7 +50,8 @@ export interface ReleaseFeed {
   releases: Release[];
 }
 
-const VERSION = /^\d{4}\.\d+\.\d+$/;
+// Semantic versions from v0.1.0; releases up to v2026.12.2 were numbered by date and still appear in the list.
+const VERSION = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/;
 
 /** Throws on anything that would put a wrong or empty feed on the site. */
 export function validateFeed(raw: unknown): ReleaseFeed {
@@ -64,7 +65,7 @@ export function validateFeed(raw: unknown): ReleaseFeed {
   const seen = new Set<string>();
   for (const r of doc.releases) {
     if (!VERSION.test(r.version) || r.tag !== `v${r.version}`)
-      throw new Error(`releases fixture: ${r.tag} is not vYYYY.M.N`);
+      throw new Error(`releases fixture: ${r.tag} is not vMAJOR.MINOR.PATCH`);
     if (seen.has(r.tag)) throw new Error(`releases fixture: ${r.tag} appears twice`);
     seen.add(r.tag);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(r.date)) throw new Error(`releases fixture: ${r.tag} has a bad date`);

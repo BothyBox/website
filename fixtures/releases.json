@@ -1,8 +1,93 @@
 {
   "schema": 1,
   "repo": "BothyBox/bothy",
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "releases": [
+    {
+      "tag": "v0.1.0",
+      "version": "0.1.0",
+      "name": "BothyBox v0.1.0",
+      "date": "2026-12-02",
+      "url": "https://github.com/BothyBox/bothy/releases/tag/v0.1.0",
+      "changes": [
+        {
+          "title": "chore(installer): pin v2026.12.2, its sha and the hash of its final checksums.txt",
+          "pr": 509,
+          "url": "https://github.com/BothyBox/bothy/pull/509"
+        },
+        {
+          "title": "licence: FSL-1.1-MIT, the Functional Source License",
+          "pr": 510,
+          "url": "https://github.com/BothyBox/bothy/pull/510"
+        },
+        {
+          "title": "release: semantic versioning, starting at v0.1.0",
+          "pr": 511,
+          "url": "https://github.com/BothyBox/bothy/pull/511"
+        }
+      ],
+      "compareUrl": "https://github.com/BothyBox/bothy/compare/v2026.12.2...v0.1.0",
+      "assets": [
+        {
+          "name": "bothy_0.1.0_darwin_amd64.tar.gz",
+          "size": 4245335,
+          "sha256": "d27df8f07dbc0490d9f1cc50b2324a4e1b00b7f411b64f494fedcadcd306e7ac",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v0.1.0/bothy_0.1.0_darwin_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_0.1.0_darwin_arm64.tar.gz",
+          "size": 3889055,
+          "sha256": "296a1dba8554d61540af7e269810be985b173b83b92c8ff16e62677ba6f07e61",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v0.1.0/bothy_0.1.0_darwin_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_0.1.0_linux_amd64.tar.gz",
+          "size": 4182101,
+          "sha256": "6c010c233b018a305c9f13223e182f95f41a95ebb241cee4ce938ac3fc8b8daf",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v0.1.0/bothy_0.1.0_linux_amd64.tar.gz"
+        },
+        {
+          "name": "bothy_0.1.0_linux_arm64.tar.gz",
+          "size": 3747621,
+          "sha256": "f8cd839ae05ea34dcf1bc74d7d6357ef674f6c699038363a8735f36bb88984dd",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v0.1.0/bothy_0.1.0_linux_arm64.tar.gz"
+        },
+        {
+          "name": "bothy_0.1.0_windows_amd64.zip",
+          "size": 4253099,
+          "sha256": "12d85c54eb1517bc5dfee2144f8ef0a62d6df9946df78968dd17019eb7b9227f",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v0.1.0/bothy_0.1.0_windows_amd64.zip"
+        },
+        {
+          "name": "bothy_0.1.0_windows_arm64.zip",
+          "size": 3776851,
+          "sha256": "1ba5c4bc0d15ec1459c7183f7ec833b2513bc7b785ee21a21cdd72ce17329cbd",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v0.1.0/bothy_0.1.0_windows_arm64.zip"
+        },
+        {
+          "name": "checksums.txt",
+          "size": 670,
+          "sha256": "b66e4eb9a4af35704c2745d6298d52ba6d84f634fc07d42a17f03bb5f57aa7d5",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v0.1.0/checksums.txt"
+        },
+        {
+          "name": "release-manifest.json",
+          "size": 4243,
+          "sha256": "44d48fcd74761cb9f3597b5333ba46499a3a188df4590e2ed40174210ddc7b52",
+          "url": "https://github.com/BothyBox/bothy/releases/download/v0.1.0/release-manifest.json"
+        }
+      ],
+      "manifest": {
+        "schema": 1,
+        "commit": "d03ebc5d9e9d1d610faa5a128f663a4d66a748bf",
+        "images": 3,
+        "platforms": [
+          "linux/amd64",
+          "linux/arm64"
+        ],
+        "thirdParty": 15
+      }
+    },
     {
       "tag": "v2026.12.2",
       "version": "2026.12.2",
