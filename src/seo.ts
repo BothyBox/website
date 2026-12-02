@@ -107,7 +107,7 @@ export const SEO: Record<string, SeoEntry> = {
   '/docs/overview/': {
     title: 'The BothyBox guide - BothyBox docs',
     description:
-      'BothyBox is a self-discovering console for one machine. The guide covers installing it, the files you will edit, what the console can do, and who may do it.',
+      'Home for everything you run. The guide covers installing BothyBox, the files you will edit, what the console can do, and who may do it.',
     image: 'docs',
   },
   '/docs/installing/': {
